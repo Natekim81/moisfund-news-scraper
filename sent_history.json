@@ -4,26 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "weekly.khan.co.kr/article/202611272213001",
-          "title_norm": "박홍근법사위가상원이냐vs서영교이런장관처음봤다",
-          "sent_at": "2026-11-27T22:57:18.099677+00:00"
-        },
-        {
-          "link": "polinews.co.kr/news/articleView.html?idxno=749466",
-          "title_norm": "산청읍부리지구42가구주택용지내년분양",
-          "sent_at": "2026-11-27T22:57:18.099677+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiY0FVX3lxTE83NjNvRzNjb01DcVJWNDV0ZVBOaE1jN0RuM2kwT21YQnpLZkxhUHV6REdJWWR1WWxId3N2TFZqRUlwbHEyTFZ2MGxEVWJvQk9RWm9fbGlRdFVTdGtBLVVlXy1IRQ?oc=5",
-          "title_norm": "지방소멸대응기금4년간8천억미집행지난해집행률533",
-          "sent_at": "2026-11-27T22:57:18.099677+00:00"
-        },
-        {
-          "link": "weeklytoday.com/news/articleView.html?idxno=803800",
-          "title_norm": "위클리오늘영덕군오늘1127",
-          "sent_at": "2026-11-27T22:57:18.099677+00:00"
-        },
-        {
           "link": "news.google.com/rss/articles/CBMiZkFVX3lxTE5rV2x4M2FHdHNUX3lsTU5wb0JtTmZzOVRXcjczWDVCQTJJTkpXbDJwMk1CV0xLM1lwYkpFRmJpc3BHMUlvNTh3S3B1QTlueVBrMXBORVBCd3hsZE9sRkdTOWlpNGI4dw?oc=5",
           "title_norm": "슈코체크강원나란히받던소멸기금갈라진성적표",
           "sent_at": "2026-11-28T07:57:19.676378+00:00"
@@ -127,17 +107,92 @@
           "link": "news.kbs.co.kr/news/pc/view/view.do?ncd=8725403&ref=A",
           "title_norm": "민주당국힘미래기금전액삭감요구는사실외면한정치공세",
           "sent_at": "2026-11-29T22:57:21.595051+00:00"
+        },
+        {
+          "link": "eroun.net/news/articleView.html?idxno=96987",
+          "title_norm": "김학조도의원영월지방소멸대응기금재편시군부담부터살펴야",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "idomin.com/news/articleView.html?idxno=2020918",
+          "title_norm": "기고자치구는되고통합시행정구는왜안되는가",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "gukjenews.com/news/articleView.html?idxno=3767616",
+          "title_norm": "충북도의회농정국예산안심사6082억원편성점검",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "yna.co.kr/view/AKR20261130132500054?input=1195m",
+          "title_norm": "전남광주어린이집최근3년간285곳폐원교직원2천명감소",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "bzeronews.com/news/articleView.html?idxno=826047",
+          "title_norm": "충북농정예산6000억허점도의회지원기준부터손봐야",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE1hRS1OcTFuVlE3NWc5TGJKQjAwekJiSVhrVG9XNFhDOHpuN25VRTBJNldvUTZ6WFVXLWlKYnNiTzM0SmJTcUludFdkN1U2T1BWbDRFSE94a0RERHJfWU5zbi1HZTE1cHpveF9V?oc=5",
+          "title_norm": "김학조강원도의원건물만짓는지방소멸기금안된다",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "viva100.com/article/20261126501646",
+          "title_norm": "브릿지부동산포럼지방소멸대응투자유치넘어지역경제선순환",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "dkilbo.com/news/articleView.html?idxno=562641",
+          "title_norm": "꿈의오케스트라청송6회정기연주회성황리2027년자립거점기관으",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMickFVX3lxTE9ZVFRub0w3X3NqM3FFQUZpdDlSMU8zV0F0QVFxd01JZWs1QUhpbU9INzhjZjVjR2tId3dZSVY4TnRBUkZxZXBXQ3VYSXJSQndVOHRzWXE1T2gxQXpvT21nemZzSnR0M2xSRFM0c2xROWF6UQ?oc=5",
+          "title_norm": "돈은줄고부담은커진다김학조의원지방소멸기금개편에경고",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "newswhoplus.com/news/articleView.html?idxno=75796",
+          "title_norm": "단독동두천시반려동물테마파크사업타당성전면재검토지적제기",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "newspim.com/news/view/20261130000846",
+          "title_norm": "경남도지방소멸대응기금사업전환주거와정착성과집중",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "sisajournal.com/news/articleView.html?idxno=395635",
+          "title_norm": "제주24시제주도대한민국사회연대경제박람회서성장촉진이행",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "headlinejeju.co.kr/news/articleView.html?idxno=602972",
+          "title_norm": "제주도사회연대경제정책선도대통령표창수상",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "cnbnews.com/news/articleView.html?idxno=1025824",
+          "title_norm": "박준규서피비치대표양양해변에서찾은지역소멸해법",
+          "sent_at": "2026-11-30T07:57:21.282979+00:00"
+        },
+        {
+          "link": "asiatime.co.kr/article/20261130500078",
+          "title_norm": "법정시한이틀앞미래기금평행선민주편성관행외면한공세",
+          "sent_at": "2026-11-30T07:57:22.752499+00:00"
+        },
+        {
+          "link": "yna.co.kr/view/AKR20261130011800011?input=1195m",
+          "title_norm": "전국주요신문톱뉴스30일조간",
+          "sent_at": "2026-11-30T07:57:22.752499+00:00"
         }
       ],
-      "last_checked_utc": "2026-11-29T22:57:16.692645+00:00"
+      "last_checked_utc": "2026-11-30T07:57:15.997563+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMiakFVX3lxTE5La1dHRENYNHp2RE5SQ3NBYlczLVlUeF9WWkJEOXZ3M2tiYnFpSDdmRW5LMWFXYWlja3hyeHhNanBrRElwVnc0cTBIcmpwWWxpSmlkNzhlSGxKY1RsRXNyT2VKTHdpQU5JaXc?oc=5",
-          "title_norm": "정부지원약속12년인구감소지역된동두천",
-          "sent_at": "2026-11-27T22:57:21.686952+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMia0FVX3lxTE90dHFyd0h4TlJSd3ZMN1V1Qkh5dVE5QW9SM2FFSEt3OGRzUWFDQmhUT1F0MFFQOHNEV3Z3UDZrdVNrMjBHVXQwVy1UWXNBZ05mLVVlYy1vcWNiWF85UUF1ZkVKQ25KODdiMnFv?oc=5",
           "title_norm": "단양군2393명청소년이서울포스타워에서2026년인구감소지역성장지원사업장관상수상",
@@ -172,9 +227,34 @@
           "link": "news.google.com/rss/articles/CBMiSkFVX3lxTFBfWDRMM2dzUjR2a2g4ZHZYOGE1d3c1Nk40MV9NbUdvOWtRY0FINUU1em5TWTViZXBUZ1B5enlOYUxmWDNldkFlWVVn?oc=5",
           "title_norm": "지방세감면으로사회연대경제기업지원확대설립초기인구감소지역최대100혜택",
           "sent_at": "2026-11-29T22:57:25.108910+00:00"
+        },
+        {
+          "link": "newsworker.co.kr/news/articleView.html?idxno=516947",
+          "title_norm": "완도군인구감소지역청소년성장지원최우수선정2년연속장",
+          "sent_at": "2026-11-30T07:57:26.245854+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiS0FVX3lxTE9TZVcybHp3Zm12Y3R2b2xkRmNCWTU0S3VjYWNQc0NJZHJCM0lwYlpXcWdQNWdMdTNFRGJOOXFZTDJ6cnlCN3U2dWY2MA?oc=5",
+          "title_norm": "관광지와ktx역잇는다인구감소지역교통지원문화",
+          "sent_at": "2026-11-30T07:57:26.245854+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiW0FVX3lxTFBtU0U5VkhFOEFkR2ltXzJVWjg0UWFzbFBzWWxRRWlOMWtmejFLc29WRVVHdjFiLWJLVzlHeG9TYk8wdjN0ZTJTekxxbDFiX2JQY2U2TlpRSktLN1XSAWBBVV95cUxQbFBlWnptTUZPRHo3cE9QX0hhb0xFUC16aXlFNXJIb1hJZDQ3VEZFMmg5M3JhLTBNdE9nRVZONHdLVEw2RzVxM0NIRnZpYUw4elVVYU5wZUNvbjJsVVlub1Q?oc=5",
+          "title_norm": "문체부인구감소지역관광교통개선지원지역당국비4억원",
+          "sent_at": "2026-11-30T07:57:26.245854+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiXEFVX3lxTE50UXM0M2NWSlh0bjMyVUlBRjhIVV9vWlBqam9WUldzR0hvN0NLNmdaUUtTY3ZvT3hDNEZuYzA4Y3U5WkQxd1NuUnFWTm5RMUsyajdrTnFXTjJlakZP?oc=5",
+          "title_norm": "한국관광공사관광교통촉진지역공모인구감소지역2곳국비4억지원",
+          "sent_at": "2026-11-30T07:57:26.245854+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiW0FVX3lxTE5GY0NGam1ZWUNjdktxNm5RZzVtRV8xZTYxZklyVlh6S19nVExhNXZEQ3FNVS1HbGkzVWd0SWdRNkVMZGI5bUltNWJfVzByQkV0VGQ3bWI4TnA0WXfSAWBBVV95cUxQTHFtUTZzZzBJR2xCRHhvdGQtODJEcUljSXA2RHNoS0xLTzd3YTRUZHY3SXNpQWV2YzgwdXZGSlcwWjg5MG1wclFTVzBOSG14dVBBU1Mxci0yMnd2aTJCa0E?oc=5",
+          "title_norm": "재정열악인구감소지역에골목형상점가지정문턱낮춘다",
+          "sent_at": "2026-11-30T07:57:26.245854+00:00"
         }
       ],
-      "last_checked_utc": "2026-11-29T22:57:16.692645+00:00"
+      "last_checked_utc": "2026-11-30T07:57:15.997563+00:00"
     },
     "life": {
       "articles": [
@@ -182,13 +262,18 @@
           "link": "news.google.com/rss/articles/CBMiZkFVX3lxTE0weFJTcElrUXR4Z3ZIODVremw5NUtwUkozQVRjYng5NUphcU03YUM2S2p5S0xVcVlqc1BsdmFWdmdZVElsNmc3dlkyc2l3VzhRQTJtNzNuSHhGQ0lhR3Q4b3hzS0xMZ9IBa0FVX3lxTFBWeHAyaWhDbHR1Mlo3eUxlS0UxUFJNaWFRSnBUejVoUjhiSW8zLVE0LWxhOGd5QjNiVnplUGh6U0ZfdWdOaDVOZkZjcGRIeTZsVHMzY0p5WEh0WXlrbExqU21jcGRlRlFaSXVz?oc=5",
           "title_norm": "75압승한강성휘목포시장국립의대상실감에사과생활인구100만해양허브해상풍력부두김산업으로승부",
           "sent_at": "2026-11-29T22:57:28.485789+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE11Rk5aYmljenQ3OG1fUmpaU3hCaHp3cGxheTZIcm9EaEtMMjlRZlg1UTJhaUdyMnp2bFB5VDJzcU0ybXV2YTJidkp4MVZpaHFtMkgtOTdaYlZjWTV4bGNiNnZ0NjVqSV92NFg0?oc=5",
+          "title_norm": "충남농촌유학학교875확대교육으로농촌생활인구늘린다",
+          "sent_at": "2026-11-30T07:57:29.658873+00:00"
         }
       ],
-      "last_checked_utc": "2026-11-29T22:57:16.692645+00:00"
+      "last_checked_utc": "2026-11-30T07:57:15.997563+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2026-11-29",
+    "pm": "2026-11-30",
     "am": "2026-11-30"
   }
 }
