@@ -4,16 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "news.google.com/rss/articles/CBMiZkFVX3lxTE5rV2x4M2FHdHNUX3lsTU5wb0JtTmZzOVRXcjczWDVCQTJJTkpXbDJwMk1CV0xLM1lwYkpFRmJpc3BHMUlvNTh3S3B1QTlueVBrMXBORVBCd3hsZE9sRkdTOWlpNGI4dw?oc=5",
-          "title_norm": "슈코체크강원나란히받던소멸기금갈라진성적표",
-          "sent_at": "2026-11-28T07:57:19.676378+00:00"
-        },
-        {
-          "link": "polinews.co.kr/news/articleView.html?idxno=749508",
-          "title_norm": "산청청소년이군수에게건넨다섯가지제안",
-          "sent_at": "2026-11-28T07:57:19.676378+00:00"
-        },
-        {
           "link": "news.google.com/rss/articles/CBMiX0FVX3lxTE9Vaks2TGlpaDBINF9rS1NHR2tvdmJxNXBHaWRneWlzVUNUdUk0Y3pYS05UQ1E1S1k5UzN4M1l0OFBpUmpudTYybFd0Z21Ib3FnbTZTVW9wNkNtbHNvM2xF?oc=5",
           "title_norm": "조주홍영덕군수지방소멸대응에앞장",
           "sent_at": "2026-11-29T07:57:28.938373+00:00"
@@ -187,17 +177,102 @@
           "link": "yna.co.kr/view/AKR20261130011800011?input=1195m",
           "title_norm": "전국주요신문톱뉴스30일조간",
           "sent_at": "2026-11-30T07:57:22.752499+00:00"
+        },
+        {
+          "link": "biz.heraldcorp.com/article/10954577?ref=naver",
+          "title_norm": "월15만원농어촌기본소득2028년이후전국확대법제화필요",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "daily.hankooki.com/news/articleView.html?idxno=1430584",
+          "title_norm": "상주시주민주도마을리빙랩성과공유마을공동체활성화",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "daejonilbo.com/news/articleView.html?idxno=2317430",
+          "title_norm": "자치리포트떠나는이유부터살펴야",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "ksilbo.co.kr/news/articleView.html?idxno=1073952",
+          "title_norm": "기고인구유출해법평생학습에있다",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "kwnews.co.kr/article/20261130501204",
+          "title_norm": "강원도의회9조원대예산심사돌입신청사주변재산권교부세감소",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMic0FVX3lxTE5iVDd2dk9CUVE1U1BRaW1xWW5BaWVlQksxbXBMMWNFYk80SGNTQjRrRFlZTEFtclNFZTRRQ1ZwN1R4NjRhUEZxUWcwRWs2SUFNV1M4X3Y0ejk2OFRRa3lKLVhWbm82TkFXaG03eVRfMUppRWM?oc=5",
+          "title_norm": "김학조강원도의원소멸대응기금시군부담2050재정여건살펴야",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiYEFVX3lxTFB5aTN3U09yVmZpdHMtaXROQkNsOXBMNWl6a0p0MjhUSkp6S1hQaGlOUm5GdmU3MlljTi1Ya05pS1lqVWVxd0pkcXptVmptMVp1MEd3M3dsNWRUcHBURi1BOQ?oc=5",
+          "title_norm": "소멸기금300억격차김옥정의원진도군관리부실추궁",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE1ZYnBmSUJnZEF2YThLb1JwQ0oxNklkSGJnYm5pTmlZYjNqTHlLaEhmWFpYSHpoYmJoSlU4MVVNaW9MQkRLam9mcFhFY29QVTBEOW50eDdOS256R1Y1UFBqaldjSnRRYWVuRjkw?oc=5",
+          "title_norm": "장성군지방소멸대응기금120억원인구감소막을수있나",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "jejunews.com/news/articleView.html?idxno=2229157",
+          "title_norm": "전력계통포화햇빛소득마을조성수익보장걸림돌",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "dynews.co.kr/news/articleView.html?idxno=876368",
+          "title_norm": "충북도농정예산일률적산정도마위",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "newstnt.com/news/articleView.html?idxno=731335",
+          "title_norm": "충북도의회건설농림위원회제439회정례회제2차회의개최",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "newsis.com/view/NISX20261130_0003889564",
+          "title_norm": "지방선거직전편성한전남광주40억이주민사업신청지자체전무",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibkFVX3lxTFA3Rnc1QjBZdHBERUgya2RmZHI4bkdWcXJTT1Jid1ZSazh5OFdkdVdJQndIbHM1eHBLZ1RZaVN3dERiQ0Y5SjZ3b2NZVTA1TFJfQkd5aFJSdG9xdHRjbW1QNlcwby1MYnAyVFE4SElR?oc=5",
+          "title_norm": "청송군지방소멸대응기금으로오케스트라운영재원확보2027년자립",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "idomin.com/news/articleView.html?idxno=2020952",
+          "title_norm": "통영시인구감소지역격상전5년간소멸기금절반만집행",
+          "sent_at": "2026-11-30T22:57:19.908320+00:00"
+        },
+        {
+          "link": "news.knn.co.kr/news/article/195131",
+          "title_norm": "경남도햇빛소득마을지원예산40억전액유보",
+          "sent_at": "2026-11-30T22:57:21.425193+00:00"
+        },
+        {
+          "link": "catholicnews.co.kr/news/articleView.html?idxno=35595",
+          "title_norm": "새책무로부터의창조오직나답게산다는것은공업고소년들",
+          "sent_at": "2026-11-30T22:57:21.425193+00:00"
+        },
+        {
+          "link": "ttlnews.com/news/articleView.html?idxno=3167734",
+          "title_norm": "전춘성진안군수대한민국시장군수구청장협의회민선9기군수대표선",
+          "sent_at": "2026-11-30T22:57:21.425193+00:00"
+        },
+        {
+          "link": "jejumaeil.net/news/articleView.html?idxno=407277",
+          "title_norm": "제주햇빛소득마을지원사업철저검증",
+          "sent_at": "2026-11-30T22:57:21.425193+00:00"
         }
       ],
-      "last_checked_utc": "2026-11-30T07:57:15.997563+00:00"
+      "last_checked_utc": "2026-11-30T22:57:14.483196+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE90dHFyd0h4TlJSd3ZMN1V1Qkh5dVE5QW9SM2FFSEt3OGRzUWFDQmhUT1F0MFFQOHNEV3Z3UDZrdVNrMjBHVXQwVy1UWXNBZ05mLVVlYy1vcWNiWF85UUF1ZkVKQ25KODdiMnFv?oc=5",
-          "title_norm": "단양군2393명청소년이서울포스타워에서2026년인구감소지역성장지원사업장관상수상",
-          "sent_at": "2026-11-28T07:57:23.390227+00:00"
-        },
         {
           "link": "dynews.co.kr/news/articleView.html?idxno=875966",
           "title_norm": "보은군인구감소지역청소년성장지원사업2년연속우수지역선정",
@@ -252,9 +327,14 @@
           "link": "news.google.com/rss/articles/CBMiW0FVX3lxTE5GY0NGam1ZWUNjdktxNm5RZzVtRV8xZTYxZklyVlh6S19nVExhNXZEQ3FNVS1HbGkzVWd0SWdRNkVMZGI5bUltNWJfVzByQkV0VGQ3bWI4TnA0WXfSAWBBVV95cUxQTHFtUTZzZzBJR2xCRHhvdGQtODJEcUljSXA2RHNoS0xLTzd3YTRUZHY3SXNpQWV2YzgwdXZGSlcwWjg5MG1wclFTVzBOSG14dVBBU1Mxci0yMnd2aTJCa0E?oc=5",
           "title_norm": "재정열악인구감소지역에골목형상점가지정문턱낮춘다",
           "sent_at": "2026-11-30T07:57:26.245854+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibEFVX3lxTE9FWHRiNTJTX1BuT1JQQUtUaW5IWHpsUWdXTmFnM1Y1SDVYcjhsbHVzQzU0OFNMNmhqREMzTEdxbmlTeG9LaU80VzlQQVRyRlU4RnRZbUwwSWxuRTU4ZTZPRUVqNHZfUVd1eW15SQ?oc=5",
+          "title_norm": "장흥군청소년수련관이사장상수상인구감소지역성장지원성과인정",
+          "sent_at": "2026-11-30T22:57:24.957405+00:00"
         }
       ],
-      "last_checked_utc": "2026-11-30T07:57:15.997563+00:00"
+      "last_checked_utc": "2026-11-30T22:57:14.483196+00:00"
     },
     "life": {
       "articles": [
@@ -267,13 +347,18 @@
           "link": "news.google.com/rss/articles/CBMia0FVX3lxTE11Rk5aYmljenQ3OG1fUmpaU3hCaHp3cGxheTZIcm9EaEtMMjlRZlg1UTJhaUdyMnp2bFB5VDJzcU0ybXV2YTJidkp4MVZpaHFtMkgtOTdaYlZjWTV4bGNiNnZ0NjVqSV92NFg0?oc=5",
           "title_norm": "충남농촌유학학교875확대교육으로농촌생활인구늘린다",
           "sent_at": "2026-11-30T07:57:29.658873+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiVEFVX3lxTFA1YWNsV1JfMnFKclFuNGFhVjBUd3QxbXpkVlFTODYyWm5sbFJkV0E4NWtmVGxoenRTRmlJSzJEMDg5T1hDcFJsYVV5WDFVU3RaM0x6RA?oc=5",
+          "title_norm": "남구인구대전환시대생활인구와남구의미래직원교육실시",
+          "sent_at": "2026-11-30T22:57:28.340533+00:00"
         }
       ],
-      "last_checked_utc": "2026-11-30T07:57:15.997563+00:00"
+      "last_checked_utc": "2026-11-30T22:57:14.483196+00:00"
     }
   },
   "slot_runs": {
     "pm": "2026-11-30",
-    "am": "2026-11-30"
+    "am": "2026-12-01"
   }
 }
