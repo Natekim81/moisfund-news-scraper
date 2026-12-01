@@ -4,51 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "news.google.com/rss/articles/CBMiX0FVX3lxTE9Vaks2TGlpaDBINF9rS1NHR2tvdmJxNXBHaWRneWlzVUNUdUk0Y3pYS05UQ1E1S1k5UzN4M1l0OFBpUmpudTYybFd0Z21Ib3FnbTZTVW9wNkNtbHNvM2xF?oc=5",
-          "title_norm": "조주홍영덕군수지방소멸대응에앞장",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
-          "link": "dkilbo.com/news/articleView.html?idxno=562494",
-          "title_norm": "조주홍영덕군수인구감소지역시장군수구청장협의회감사선출",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
-          "link": "sedaily.com/article/20120273?ref=naver",
-          "title_norm": "둘째낳아도그대로인정책모기지금리대출후출산도혜택검토해",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
-          "link": "idaegu.com/news/articleView.html?idxno=667351",
-          "title_norm": "뉴스초점계획은실행으로실행은성과로2027년민선9기성주군정",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiTEFVX3lxTFBURElJaUN1Y240TFlvbGxIbXBPeHBfRDBiZU4zRkVZMFEzQlVfbWJkLUx2RkFGZGF4UVNuQVhuNGo0UWM4N3A1NVZJTkw?oc=5",
-          "title_norm": "경남도지방소멸대응기금사업성과가시화성과중심관리체계개선강화",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
-          "link": "newsfreezone.co.kr/news/articleView.html?idxno=721877",
-          "title_norm": "경남도지방소멸대응기금사업성과가시화실질적인구유입집중",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
-          "link": "dkilbo.com/news/articleView.html?idxno=562456",
-          "title_norm": "예천군2027년도본예산7400억원편성민선9기5대핵심비전본",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
-          "link": "fnnews.com/news/202611291320272696",
-          "title_norm": "사회연대경제대통령표창받은제주내년전국박람회개최",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
-          "link": "kyongbuk.co.kr/news/articleView.html?idxno=4092374",
-          "title_norm": "종이악기로시작한청송아이들6년만에70인오케스트라로성장",
-          "sent_at": "2026-11-29T07:57:28.938373+00:00"
-        },
-        {
           "link": "news1.kr/local/kangwon/6369645",
           "title_norm": "너도나도정원만들기강원정주여건관광경기달라지나",
           "sent_at": "2026-11-29T22:57:21.595051+00:00"
@@ -392,37 +347,137 @@
           "link": "enewstoday.co.kr/news/articleView.html?idxno=2499002",
           "title_norm": "우리마을문제는우리가푼다상주시주민주도형마을리빙랩성과",
           "sent_at": "2026-12-01T07:57:24.162707+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE9JcTdQLUVwd09oRDdYcE5YelBjZXdpeDJCc0NqVEtBR1JkWHZ4RDhQdlRaVTh2WnlTLW9OTk1nVHZpRGU4TGlVTWlvbE1fSG13c3FEOGhQS2xTNWFfLUhpME1KQ3I4eURKcWpz?oc=5",
+          "title_norm": "보은군2027년지방소멸대응기금100억원확보도내인구감소지역6곳중최고우수등급",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiY0FVX3lxTE5YbXhNbUxNSXNVZlhKQldBRWZycktFQW93UXpfQ21TYVd4c2drQndmTDJYcGw5YkFQYzR4RE5KR1NoZlBZSGV5eE9kbTZvUnFVMjM4R3pmT19XUjBhMWhuOHZhdw?oc=5",
+          "title_norm": "통영시2027년지방소멸대응기금60억원확보",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "munhwa.com/article/11635558?ref=naver",
+          "title_norm": "동두천시시민이직접뽑은2026년동두천10대뉴스선정",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "segye.com/newsView/20261201515528?OutUrl=naver",
+          "title_norm": "인구유입정책성과따져차등지방소멸기금최대두배격차",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "jeonmae.co.kr/news/articleView.html?idxno=1318008",
+          "title_norm": "지방소멸대응기금등급별배분강원화천120억홍천80억양구60억",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "kwnews.co.kr/article/20261201500552",
+          "title_norm": "의정소식횡성군의회2026년12월1일",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "kado.net/news/articleView.html?idxno=2088552",
+          "title_norm": "횡성군의회중계석지방소멸기금취지맞는사업발굴을",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "kwnews.co.kr/article/20261201501648",
+          "title_norm": "영월정선화천에각120억원강원인구감소지역에지방소멸대응기금",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMib0FVX3lxTE5MUUwzd1FzSl94V1FSWUZFdDA3MlBtTUVCTGxzb1lQVmg5X0xCZWNldFB4MXY0SFNlYy10WmRIbU1sRzcwb0Fya2lZaE01aGJjY0lNbmh4YUp5eTg1V053RXFtMFBhQ0tEWlVGd3J6TQ?oc=5",
+          "title_norm": "영월정선등120억씩내년지방소멸대응기금성과따라2배차등지급",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "agrinet.co.kr/news/articleView.html?idxno=409359",
+          "title_norm": "기본소득이농촌살리려면읍면주민자치와연결해야",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "news.kbs.co.kr/news/pc/view/view.do?ncd=8727555&ref=A",
+          "title_norm": "밀양하동내년지방소멸대응기금120억원씩배정",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMickFVX3lxTFBReW5DZ1dhLU9FbUZ5TkNGcExZLVB1clF4cjM2R2hpanVOaDlLenlfeTNZamVuMl9mcFNEWnAtZDdvOUYycUk4Nmw0dWhnN2YydUJoNkdyUjdaYjNjZjEzTnJhbGFwYncxVnZXS3ZCT1h4QQ?oc=5",
+          "title_norm": "문화예술테마타운에120억투입계획김학조도의원정착효과중요",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "breaknews.com/1255775",
+          "title_norm": "영동군77억투입청년센터건립완료내년3월개관목표본격준비",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "newstnt.com/news/articleView.html?idxno=731697",
+          "title_norm": "김학조도의원120억테마타운예산심사서체류효과주문",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "news.bbsi.co.kr/news/articleView.html?idxno=4122280",
+          "title_norm": "김학조강원도의원문화예술테마타운주민일자리소득으로이어져",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "agrinet.co.kr/news/articleView.html?idxno=409376",
+          "title_norm": "농어촌기본소득이만들어가는맛맛맛",
+          "sent_at": "2026-12-01T22:57:23.199538+00:00"
+        },
+        {
+          "link": "mt.co.kr/policy/2026/12/01/2026120120024228962",
+          "title_norm": "지방소멸대응기금7500억배분확정지역별배분격차최대2배확대",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
+        },
+        {
+          "link": "korea.kr/news/policyNewsView.do?newsId=148976885&call_from=naver_news",
+          "title_norm": "내년지방소멸대응기금배분액확정성과반영주민체감사업확대",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
+        },
+        {
+          "link": "kwangju.co.kr/article.php?aid=1796122800805918277",
+          "title_norm": "어린이집285곳줄고보직교육원2126명감소",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
+        },
+        {
+          "link": "cctoday.co.kr/news/articleView.html?idxno=2241302",
+          "title_norm": "충북광역버스남부권편중정무특보지역구챙기기뒷말",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
+        },
+        {
+          "link": "kyongbuk.co.kr/news/articleView.html?idxno=4092826",
+          "title_norm": "상주의성영덕청도지방소멸대응기금각각100억원확보",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
+        },
+        {
+          "link": "kukinews.com/article/view/kuk202612010238",
+          "title_norm": "정선영월등인구감소지역7곳지방소멸기금120억원씩지원",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
+        },
+        {
+          "link": "jjn.co.kr/news/articleView.html?idxno=1058860",
+          "title_norm": "전북지방소멸대응기금830억확보익산장수최우수등급",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiXEFVX3lxTE1aM1huSUtMMlA0cUJ0YzkyNkExSUJfTXJwMnhRZE9BaDYyZW9VaUtEaE5oQno2NG1yS0NMRTMyOVNWdzhCMnJUQm04MFdQZjVGZW5EcTFlbXNZeDd3?oc=5",
+          "title_norm": "경상남도의회지방소멸기금사업함양사계포유집행률9우려조현신의원통제영수국프로젝트전철밟을라",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
+        },
+        {
+          "link": "kihoilbo.co.kr/news/articleView.html?idxno=3042816",
+          "title_norm": "지방소멸대응기금등급별격차확대인천강화12억옹진12억",
+          "sent_at": "2026-12-01T22:57:24.872290+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-01T07:57:16.974896+00:00"
+      "last_checked_utc": "2026-12-01T22:57:18.206516+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "dynews.co.kr/news/articleView.html?idxno=875966",
-          "title_norm": "보은군인구감소지역청소년성장지원사업2년연속우수지역선정",
-          "sent_at": "2026-11-29T07:57:32.525691+00:00"
-        },
-        {
-          "link": "inews365.com/news/article.html?no=945592",
-          "title_norm": "단양군2026년인구감소지역청소년성장지원포럼서최우수지자체",
-          "sent_at": "2026-11-29T07:57:32.525691+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiYkFVX3lxTE1mYlAwTG5uSmhYdFdES0xRUW1xVmFPb2wxN2Rvdmd2bWhfT0ZLZ01YOE84MEJ2eHQwNFd6REJHQnBDU09LQTFHbXQyTVUwRXNOUVctdElrckk1bk9BeldiR0Zn?oc=5",
-          "title_norm": "인구감소지역의한계를넘어보은군청소년성장지원사업2년연속수상",
-          "sent_at": "2026-11-29T07:57:32.525691+00:00"
-        },
-        {
-          "link": "ggilbo.com/news/articleView.html?idxno=1196100",
-          "title_norm": "단양군인구감소지역청소년성장지원사업전국최우수",
-          "sent_at": "2026-11-29T07:57:32.525691+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMia0FVX3lxTFBXU0FoY3dOR0xTMjk0RXB1QjUxdjRPYVBBeC1KTUlmMVA4SURlT0RHalM2UGlUX0Zvdm5CMXc1cEpqUy03bnBySHk1dmNOeDNGUWV3UXU4bVl0WXcyVmVqUjF4QV8yMlhvaXJn?oc=5",
-          "title_norm": "김성원의원인구감소지역정부지원확대법안발의",
-          "sent_at": "2026-11-29T07:57:32.525691+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMiSkFVX3lxTFBfWDRMM2dzUjR2a2g4ZHZYOGE1d3c1Nk40MV9NbUdvOWtRY0FINUU1em5TWTViZXBUZ1B5enlOYUxmWDNldkFlWVVn?oc=5",
           "title_norm": "지방세감면으로사회연대경제기업지원확대설립초기인구감소지역최대100혜택",
@@ -477,9 +532,14 @@
           "link": "news.google.com/rss/articles/CBMiSkFVX3lxTE9xWklSSml6dExvaXRlNUZZRXhUZXVFNU41QXk2aDRxdjAxMEk2aTVaQThQZ2FrcWo5WWF6SVF1eE05QUlQVU00Rk9n?oc=5",
           "title_norm": "동서트레일걸은10명중7명외지인인구감소지역에사람부른다",
           "sent_at": "2026-12-01T07:57:27.745711+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiXEFVX3lxTE4xTmo5Rk5tdmR2SHJuczJKZDVvWWFZQTRScGZELTJMNTZFblZLbE1USmJySzduaVhJVVM4MUdMeWo4VmtVbXpUXzNFR0RnMXlRQ21qWUFZUjRUR2ds?oc=5",
+          "title_norm": "거창군인구감소지역청소년성장지원사업2년연속우수지역선정",
+          "sent_at": "2026-12-01T22:57:28.472644+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-01T07:57:16.974896+00:00"
+      "last_checked_utc": "2026-12-01T22:57:18.206516+00:00"
     },
     "life": {
       "articles": [
@@ -502,13 +562,18 @@
           "link": "news.google.com/rss/articles/CBMibEFVX3lxTE1raTBKSTFWWVA3T2tneGxYbFlad1RQNUg5OVAzWmZRZmRjNnpiYndkZEU5SkI4eGlWa3VwVFFKVFZfSXF2R05tX1E2S2hDQWJxZHNCNDhUNnptRG9xNUgtZ0NSTHZFWWNEcUFQMQ?oc=5",
           "title_norm": "목포시의회이동수의원생활인구100만구호아닌실행과성과로증명해야",
           "sent_at": "2026-12-01T07:57:31.189639+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMickFVX3lxTE1IUU40OS1XajVYQXFJc05KQXhyMXZLYzZZamROMW5SeXk3RGZqbVIxbS1NQUpJLTkwd0NxNDR2UUlsTWlaY0NiVzdlUWNNQ2NweS1MRUt0VnllemVuaTlpSnpZbG9RNFBBTHJWWW9lb3ZvQQ?oc=5",
+          "title_norm": "목포시의회이동수의원생활인구100만실현위한구체적실행체계촉구",
+          "sent_at": "2026-12-01T22:57:31.953336+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-01T07:57:16.974896+00:00"
+      "last_checked_utc": "2026-12-01T22:57:18.206516+00:00"
     }
   },
   "slot_runs": {
     "pm": "2026-12-01",
-    "am": "2026-12-01"
+    "am": "2026-12-02"
   }
 }
