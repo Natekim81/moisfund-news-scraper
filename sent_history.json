@@ -267,9 +267,39 @@
           "link": "cnbnews.com/news/articleView.html?idxno=1026844",
           "title_norm": "기획국비공모사업얼마나따왔고무엇을남겼나평창군",
           "sent_at": "2026-12-07T07:57:28.453815+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE55N2kxYkRxYl9tWE0wX1hVVzQyY0pLZzdoY192N3ZacGVnMVFqSmlWMGZDSkRtVk5BNWlha3k5Sl9Rd3dLTUI2eURoNHlybkgyemF0TUZqeVdlMGVCYUZUWmQwQ0k5cmZ3SzZ3?oc=5",
+          "title_norm": "2027년지방소멸대응기금80억확보지난5년성과부터공개해야",
+          "sent_at": "2026-12-07T22:57:22.457668+00:00"
+        },
+        {
+          "link": "news.kbs.co.kr/news/pc/view/view.do?ncd=8732167&ref=A",
+          "title_norm": "여기는진주우주항공복합도시특별법공청회개최추진외",
+          "sent_at": "2026-12-07T22:57:22.457668+00:00"
+        },
+        {
+          "link": "news.kbs.co.kr/news/pc/view/view.do?ncd=8732151&ref=A",
+          "title_norm": "여기는안동신공항광역철도안동연장국가철도망반영외",
+          "sent_at": "2026-12-07T22:57:22.457668+00:00"
+        },
+        {
+          "link": "kjdaily.com/article.php?aid=1796637495694713008",
+          "title_norm": "편리한이동복지영광군농어촌교통패러다임바꾼다",
+          "sent_at": "2026-12-07T22:57:22.457668+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiZ0FVX3lxTE9HVHl6UjVvN2RqY3dhS2RzQ25kZEhYYk1zNzZsMWZuc0Z6dDF0R0JZc2RHWHZINnFWeEJqVmxxRG11cTFVOUVyYlhlY2JMX0xGUWFtaE9vNHh4YzE3ZUVUMFhzYXpHcHM?oc=5",
+          "title_norm": "지방소멸대응기금2027년배분경북시군희비엇갈려",
+          "sent_at": "2026-12-07T22:57:22.457668+00:00"
+        },
+        {
+          "link": "jeonmae.co.kr/news/articleView.html?idxno=1319711",
+          "title_norm": "사천시공공산후조리원건립본격화",
+          "sent_at": "2026-12-07T22:57:22.457668+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-07T07:57:21.774433+00:00"
+      "last_checked_utc": "2026-12-07T22:57:17.139009+00:00"
     },
     "pop": {
       "articles": [
@@ -304,7 +334,7 @@
           "sent_at": "2026-12-07T07:57:31.867126+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-07T07:57:21.774433+00:00"
+      "last_checked_utc": "2026-12-07T22:57:17.139009+00:00"
     },
     "life": {
       "articles": [
@@ -324,11 +354,11 @@
           "sent_at": "2026-12-07T07:57:35.333428+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-07T07:57:21.774433+00:00"
+      "last_checked_utc": "2026-12-07T22:57:17.139009+00:00"
     }
   },
   "slot_runs": {
     "pm": "2026-12-07",
-    "am": "2026-12-07"
+    "am": "2026-12-08"
   }
 }
