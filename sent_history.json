@@ -4,21 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "viva100.com/article/20261205500230",
-          "title_norm": "대학지산학연협력으로로컬창업거점돼야",
-          "sent_at": "2026-12-05T22:57:22.007879+00:00"
-        },
-        {
-          "link": "joongangenews.com/news/articleView.html?idxno=569146",
-          "title_norm": "담양글로벌문화관세계문화로물드는연말특별체험행사운영",
-          "sent_at": "2026-12-05T22:57:22.007879+00:00"
-        },
-        {
-          "link": "joongangenews.com/news/articleView.html?idxno=569143",
-          "title_norm": "김한종장성군수돌봄부터청년자립노후까지생애주기별복지강화",
-          "sent_at": "2026-12-05T22:57:22.007879+00:00"
-        },
-        {
           "link": "news1.kr/local/daegu-gyeongbuk/6377610",
           "title_norm": "인구활력전환대구서구내년지방소멸대응기금80억확보",
           "sent_at": "2026-12-06T07:57:21.293263+00:00"
@@ -297,17 +282,67 @@
           "link": "jeonmae.co.kr/news/articleView.html?idxno=1319711",
           "title_norm": "사천시공공산후조리원건립본격화",
           "sent_at": "2026-12-07T22:57:22.457668+00:00"
+        },
+        {
+          "link": "sisajournal.com/news/articleView.html?idxno=396728",
+          "title_norm": "사천24시사천공항국제공항승격기대공항개발계획공청회안반영",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "gukjenews.com/news/articleView.html?idxno=3775844",
+          "title_norm": "남원시2026년지방소멸대응평가최우수도지사표창",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiVEFVX3lxTE9rd3NJRzEzWHBZQ1VKR2lnZ0pkMVNCZkVKSXFBQy1rakR3dTFTa2llaW4xcWNhQzc0QUl2MF9FYUFzN0JIVWZ0Ynk3emtRS0w1VTUtQQ?oc=5",
+          "title_norm": "남원시전북도지방소멸대응평가서최우수기관선정",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "newsis.com/view/NISX20261208_0003900146",
+          "title_norm": "남원소식시국립의전원설립본격지원등",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiY0FVX3lxTE0zaHpwREIzeF82emI0WEIxXzhRb1ZmUWJGb2djZk1wX2lEU0g1aW1wd2xveDhoVjdfWWM3d08xZFdrb3NvdzZmN1ozMlV5aTk3RHdWb1JUMzdaR1ZnYmx2b0FWcw?oc=5",
+          "title_norm": "남원시지방소멸대응기금집행률전북1위특별조정교부금4000만원확보",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiVEFVX3lxTFBvSG1xaXZ6NWJEYlF1bXNpaGRDendxZ1oyRElRbEVub093MWpTZ0lIVmtSTHFCU1NOajBrUFgtbVJ0LUlSR2JENDYyVkNkakxZUFZBaA?oc=5",
+          "title_norm": "남원시지방소멸대응기금집행률781전북최우수",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "youngnong.co.kr/news/articleView.html?idxno=72500",
+          "title_norm": "익산시지방소멸대응기금최우수",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMicEFVX3lxTE1lMmE2Y2lyMTZaU0FDYUd4aWlkMHZLXzY3bHFOLV9mOGhvd0wtQUoyemlFLWxiM0s1M0VBWmVtY2FFeERZQ1JEX2tBNkdBUGhHeU1sek9CeFl3X2NrcnRSTFJNWEQ3dHY5eVdvLUFadXTSAXBBVV95cUxNZTJhNmNpcjE2WlNBQ2FHeGlpZDB2S182N2xxTi1fZjhob3dMLUFKMnppRS1sYjNLNTNFQVplbWNhRXhEWUNSRF9rQTZHQVBoR3lNbHpPQnhZd19ja3J0UkxSTVhEN3R2OXlXby1BWnV0?oc=5",
+          "title_norm": "남원시지방소멸대응도내1위교부금4천만원",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "imaeil.com/page/view/2026120813322573815",
+          "title_norm": "경북도덮친이례적예산삭감집행부도의회갈등고조",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "kyosu.net/news/articleView.html?idxno=212876",
+          "title_norm": "연구개발성과를국민의삶으로미션지향적정부라는새요구",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
+        },
+        {
+          "link": "newsmaker.or.kr/news/articleView.html?idxno=187220",
+          "title_norm": "감사의목표는조직의변화와혁신",
+          "sent_at": "2026-12-08T07:57:23.424589+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-07T22:57:17.139009+00:00"
+      "last_checked_utc": "2026-12-08T07:57:17.922484+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMikAFBVV95cUxNVjhabU9ad3hxcDRRSEJnY0lGVlRCNlp5YWRmYjV1TU1DTW1rd1BOZTFKTWlRa1Q2a0JuVHRGaUpvRmRrd2YtMEtDSlpDdmRReDNhZ1RXcERsdVpkVFZkRTV1WXhKVHpDRW5XRUdJaF9aMnl3NGxuSGFsVjNYNExOQ2VJSFN2ajI4Y0VrbjJ0Zm8?oc=5",
-          "title_norm": "디지털관광주민증혜택개선인구감소지역여행을더욱특별하게네이버블로그",
-          "sent_at": "2026-12-05T22:57:25.567673+00:00"
-        },
         {
           "link": "asiatoday.co.kr/kn/view.php?key=20261206010002025",
           "title_norm": "충북농어촌기본소득5개군확대인구감소지역제천은제외",
@@ -332,17 +367,22 @@
           "link": "news.google.com/rss/articles/CBMidEFVX3lxTE95andybXJkWWdnX1FZSEZ2alUtWndBa3QxcjJOTlRVX1JfRTFjNmluLVNZMUxvREdRS2d6b09iNVRGQVJ6Sl9BeHVfeEFXV0ZnOUozUHhBMkpQSGc4anpGaVZaYlRfa3gxZU1hSG5rSVR4Mk90?oc=5",
           "title_norm": "강경윤의원인구감소지역영유아돌봄사업제자리지적",
           "sent_at": "2026-12-07T07:57:31.867126+00:00"
+        },
+        {
+          "link": "econovill.com/news/articleView.html?idxno=759996",
+          "title_norm": "은행공동atm4곳8곳확대인구감소지역금융편의높인다",
+          "sent_at": "2026-12-08T07:57:26.964766+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiaEFVX3lxTE1ZZE9DLWZtbi1CSFA2RFE0cVc2dFl6ZWQ2bF9pYTN5Q0F3cXQxR2lLRkpRYmdJcE1hYTJaQmctX0NKdUpuS1VfVlUzX1loNVVMZ3JkVnVSNVYzZXNzcUxIcGo1M1FoQkhS?oc=5",
+          "title_norm": "농협은행타행점포없는인구감소지역22개군서영업망유지소상공인자금조달뒷받침",
+          "sent_at": "2026-12-08T07:57:26.964766+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-07T22:57:17.139009+00:00"
+      "last_checked_utc": "2026-12-08T07:57:17.922484+00:00"
     },
     "life": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMiYEFVX3lxTFBLdWdfU1ZlX3FMRVRtVm9rSzNmN1VlaVBhZ2xzWXZsQlh5R2dFYjIxUURJd2NGbXBwZDlhVXRBYTQwRTBtLXdJVkg1WHVfSEljUXRvVmtGaDVxX093Zm43atIBeEFVX3lxTFBNSldkMGZtQ1NyZlkwUGJZNWo5Y0ZuVmtBS2FZckIwck1yeVZIcXlDLTRNLTh3R1lvWlJGeHRlanRFVGNoTUZ1ZzMzYVJGSFNld3BTV0JvR25wQ3I3SEpnRmRESzVzcENRZmpEUmNkYVlGZEhKTWlOcg?oc=5",
-          "title_norm": "장동혁경북전통시장찾아생활인구늘릴방안찾아야민생행보",
-          "sent_at": "2026-12-05T22:57:29.028656+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMiTEFVX3lxTE1keEdwTWxhTE5kVnkxMjNOZ0J3YTdmZGo0Y2pYV2NYNGEwdm5GbTlGcWJULURQM19abjdUUEdDczBOZkhURk4yRm1BN20?oc=5",
           "title_norm": "지방소멸해법을찾아서한달살아보고정착한다생활인구가지방소멸의대안될까",
@@ -354,11 +394,11 @@
           "sent_at": "2026-12-07T07:57:35.333428+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-07T22:57:17.139009+00:00"
+      "last_checked_utc": "2026-12-08T07:57:17.922484+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2026-12-07",
+    "pm": "2026-12-08",
     "am": "2026-12-08"
   }
 }
