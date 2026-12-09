@@ -297,9 +297,14 @@
           "link": "agrinet.co.kr/news/articleView.html?idxno=409545",
           "title_norm": "농어촌기본소득x사회연대경제없으면직접만들자장터부터카페까",
           "sent_at": "2026-12-09T07:44:27.497448+00:00"
+        },
+        {
+          "link": "geconomy.co.kr/news/article.html?no=326780",
+          "title_norm": "해남군청년주거부담덜고살림살이는알뜰하게생활정책성과",
+          "sent_at": "2026-12-09T07:57:21.933568+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-09T07:44:19.623506+00:00"
+      "last_checked_utc": "2026-12-09T07:57:17.102701+00:00"
     },
     "pop": {
       "articles": [
@@ -337,9 +342,14 @@
           "link": "news.google.com/rss/articles/CBMibkFVX3lxTE9KNFRucWkxWFgwQUJYQk90UnBpVXFaUVoxYnBlLVMtZkdzVzlXZ3IwXzczbG1LWkZESXNLdmswTUZZVVhTemxOZVAtbG1MaTNwR0F4VzNWR0dlM3pxbndnN2JtTjA3ejNfYmRQTF9n?oc=5",
           "title_norm": "인구감소지역통영정책도연속성현장성갖춰야",
           "sent_at": "2026-12-09T07:44:31.176745+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMic0FVX3lxTFBCVlBwUXhMZ05HWFNNaVFRSUJ3bkcwZExaZE1yUE9zc2NfWmM0OVZtNzNJNlBKejVrRjF1V2toSHdtUllDaVVaNUtWcl90c3psM2ZzUWFMbS1ONnVIcjlyU3YteEtWMjNoelhzSWctalowd0XSAXdBVV95cUxOb0Fxd3N0ejRVN2VwU2ZkamU3cVBDalBHa19HREEtQlhBWV9sZGZLTnBwMS1jVzc0U1pqRE1CMXRlYWIzVTdUYzNScmlDU3JCRDZRdldrQUtlcEtuMlpGVzFvbHR6UGlkT2tGMmZUWHVjSDNSQUhFMA?oc=5",
+          "title_norm": "인구감소지역울진군에울린올해100번째아기울음소리공공분만체계빛났다",
+          "sent_at": "2026-12-09T07:57:25.440323+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-09T07:44:19.623506+00:00"
+      "last_checked_utc": "2026-12-09T07:57:17.102701+00:00"
     },
     "life": {
       "articles": [
@@ -354,11 +364,11 @@
           "sent_at": "2026-12-08T22:57:37.798724+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-09T07:44:19.623506+00:00"
+      "last_checked_utc": "2026-12-09T07:57:17.102701+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2026-12-08",
+    "pm": "2026-12-09",
     "am": "2026-12-09"
   }
 }
