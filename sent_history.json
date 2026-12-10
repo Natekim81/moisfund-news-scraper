@@ -4,36 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE55N2kxYkRxYl9tWE0wX1hVVzQyY0pLZzdoY192N3ZacGVnMVFqSmlWMGZDSkRtVk5BNWlha3k5Sl9Rd3dLTUI2eURoNHlybkgyemF0TUZqeVdlMGVCYUZUWmQwQ0k5cmZ3SzZ3?oc=5",
-          "title_norm": "2027년지방소멸대응기금80억확보지난5년성과부터공개해야",
-          "sent_at": "2026-12-07T22:57:22.457668+00:00"
-        },
-        {
-          "link": "news.kbs.co.kr/news/pc/view/view.do?ncd=8732167&ref=A",
-          "title_norm": "여기는진주우주항공복합도시특별법공청회개최추진외",
-          "sent_at": "2026-12-07T22:57:22.457668+00:00"
-        },
-        {
-          "link": "news.kbs.co.kr/news/pc/view/view.do?ncd=8732151&ref=A",
-          "title_norm": "여기는안동신공항광역철도안동연장국가철도망반영외",
-          "sent_at": "2026-12-07T22:57:22.457668+00:00"
-        },
-        {
-          "link": "kjdaily.com/article.php?aid=1796637495694713008",
-          "title_norm": "편리한이동복지영광군농어촌교통패러다임바꾼다",
-          "sent_at": "2026-12-07T22:57:22.457668+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiZ0FVX3lxTE9HVHl6UjVvN2RqY3dhS2RzQ25kZEhYYk1zNzZsMWZuc0Z6dDF0R0JZc2RHWHZINnFWeEJqVmxxRG11cTFVOUVyYlhlY2JMX0xGUWFtaE9vNHh4YzE3ZUVUMFhzYXpHcHM?oc=5",
-          "title_norm": "지방소멸대응기금2027년배분경북시군희비엇갈려",
-          "sent_at": "2026-12-07T22:57:22.457668+00:00"
-        },
-        {
-          "link": "jeonmae.co.kr/news/articleView.html?idxno=1319711",
-          "title_norm": "사천시공공산후조리원건립본격화",
-          "sent_at": "2026-12-07T22:57:22.457668+00:00"
-        },
-        {
           "link": "sisajournal.com/news/articleView.html?idxno=396728",
           "title_norm": "사천24시사천공항국제공항승격기대공항개발계획공청회안반영",
           "sent_at": "2026-12-08T07:57:23.424589+00:00"
@@ -262,9 +232,34 @@
           "link": "namdonews.com/news/articleView.html?idxno=931800",
           "title_norm": "전남광주햇빛소득마을주민소득늘리려다빚부담우려",
           "sent_at": "2026-12-09T22:57:19.875212+00:00"
+        },
+        {
+          "link": "gukjenews.com/news/articleView.html?idxno=3778398",
+          "title_norm": "영덕군인구감소대응우수사례경진대회장관상정책3건발표",
+          "sent_at": "2026-12-10T07:57:20.043968+00:00"
+        },
+        {
+          "link": "breaknews.com/1258674",
+          "title_norm": "영덕군인구감소대응우수사례로행안부장관상수상",
+          "sent_at": "2026-12-10T07:57:20.043968+00:00"
+        },
+        {
+          "link": "yna.co.kr/view/AKR20261210159800062?input=1195m",
+          "title_norm": "양양오색케이블카찬반맞서조속완공vs사업중단",
+          "sent_at": "2026-12-10T07:57:20.043968+00:00"
+        },
+        {
+          "link": "enewstoday.co.kr/news/articleView.html?idxno=2503057",
+          "title_norm": "하동협동조합매계인구감소대응우수사례대통령상수상",
+          "sent_at": "2026-12-10T07:57:20.043968+00:00"
+        },
+        {
+          "link": "shinailbo.co.kr/news/articleView.html?idxno=5093670",
+          "title_norm": "하동군인구감소대응전국1위대통령상수상",
+          "sent_at": "2026-12-10T07:57:20.043968+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-09T22:57:14.500863+00:00"
+      "last_checked_utc": "2026-12-10T07:57:13.948938+00:00"
     },
     "pop": {
       "articles": [
@@ -302,9 +297,14 @@
           "link": "news.google.com/rss/articles/CBMiZEFVX3lxTE9tNHlqcHVZemowMEpMVUlUY0RiUlpSMjZQdUY1aUpCemJfSkNMOWE3QUlSd2x2NGZ3dGU0MXBkc214S2t5eXlqOHI5ZnEtLWp2MEMwM0d5RWpHS1dDT3V6elhvOUw?oc=5",
           "title_norm": "인구감소지역영양군의농어촌기본소득실험월20만원쓰러일부러나가요",
           "sent_at": "2026-12-09T22:57:23.590312+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiekFVX3lxTFByQXJzMjlQdW9HNzAxNjRUQmJTb3NKcXpua3dqVGdVSW1WTVRRQXBsNUZvcktqLV9XLXp3ZG1CU1pvNEJwenNtZDNWdlcyZE9LRWN0aGZoNzlieVk1MERycUFrRFROdEVVNmFEVkxTLVNjbDVabTVOZFZR?oc=5",
+          "title_norm": "김인영경기도의원농수산물기반지역산업육성추진청년농어업인인구감소지역우선지원",
+          "sent_at": "2026-12-10T07:57:23.718717+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-09T22:57:14.500863+00:00"
+      "last_checked_utc": "2026-12-10T07:57:13.948938+00:00"
     },
     "life": {
       "articles": [
@@ -312,13 +312,38 @@
           "link": "seoul.co.kr/news/plan/disappearance-hidden-numbers/2026/12/09/20261209015001?wlog_tag3=naver",
           "title_norm": "숫자만늘리는생활인구주민과관계맺기정착유도절실숫자",
           "sent_at": "2026-12-08T22:57:37.798724+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiZkFVX3lxTE43T1ZRV05tNHdES2ZsSDNHTkF5WGtXQzktNHE1ZjlFeWJIYnBpS3V5MkE2RktycWI0WG9rTXZoemRybWtSd3pULUpFSGZiYzE2VnVuMlRHTXZ2dWY3Z2RlSFgtczZzUQ?oc=5",
+          "title_norm": "상주시삶의질향상중심의정책패러다임전환및생활인구확대대응",
+          "sent_at": "2026-12-10T07:57:27.396655+00:00"
+        },
+        {
+          "link": "ccdn.co.kr/news/articleView.html?idxno=1116897",
+          "title_norm": "대전중구생활인구데이터로골목상권활성화모색",
+          "sent_at": "2026-12-10T07:57:27.396655+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiVEFVX3lxTE1Td3dWYVA2ZnNiMDdfYXIwMG5nb1QyOWtOblZTM1Jmd1hfdkc1TE1kaElpYll3a29Lc3dmRElMLVc2emFRNkNrdXJfV2tRSUZmakktdA?oc=5",
+          "title_norm": "대전중구생활인구112만5000명외지인소비가전체카드사용액절반",
+          "sent_at": "2026-12-10T07:57:27.396655+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibEFVX3lxTE1IZi01WHZKVUt2ZHRNNDRyQVBEZ21ieWRMWWFwMjU0ZlhFVzEyQlRwMU5lTzMzRUNsS1NUYUM0akhKWkZJVWQ1T0JNcXg3dW5IbHE5TmxFcUFoaXRaVUUyNzhIc2FWRmh6Nklmcg?oc=5",
+          "title_norm": "대전중구생활인구112만명분석골목상권활성화나선다",
+          "sent_at": "2026-12-10T07:57:27.396655+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiX0FVX3lxTE90MHVaNkpuNkNsSXIzM0RlNGVUZVhVa19HN01HaEtrU0lBTC1JN2lTb0IybElXbWh3UjhNdXViU2FtNE1jYUtWbldpdmVZczFCRVM0Wkw2a3J0NEsxX1hN?oc=5",
+          "title_norm": "대전시중구지역상인회대상생활인구분석설명회개최보도자료기사",
+          "sent_at": "2026-12-10T07:57:27.396655+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-09T22:57:14.500863+00:00"
+      "last_checked_utc": "2026-12-10T07:57:13.948938+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2026-12-09",
+    "pm": "2026-12-10",
     "am": "2026-12-10"
   }
 }
