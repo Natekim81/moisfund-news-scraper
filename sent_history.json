@@ -4,11 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "geconomy.co.kr/news/article.html?no=326780",
-          "title_norm": "해남군청년주거부담덜고살림살이는알뜰하게생활정책성과",
-          "sent_at": "2026-12-09T07:57:21.933568+00:00"
-        },
-        {
           "link": "gukjenews.com/news/articleView.html?idxno=3777471",
           "title_norm": "김상희경북도의원농산어촌우체국택배서비스유지지원해야",
           "sent_at": "2026-12-09T22:57:19.875212+00:00"
@@ -247,17 +242,47 @@
           "link": "nocutnews.co.kr/news/6620385?utm_source=naver&utm_medium=article&utm_campaign=20261211080123",
           "title_norm": "화천기본소득인구지역경제에활력안정적재원마련관건",
           "sent_at": "2026-12-11T07:57:22.217385+00:00"
+        },
+        {
+          "link": "breaknews.com/1259318",
+          "title_norm": "부여군세출구조조정재원다변화로재정전환",
+          "sent_at": "2026-12-11T22:57:19.719050+00:00"
+        },
+        {
+          "link": "ajunews.com/view/20261211175026612",
+          "title_norm": "부여군일반회계184억감소재정구조조정본격화",
+          "sent_at": "2026-12-11T22:57:19.719050+00:00"
+        },
+        {
+          "link": "newsworker.co.kr/news/articleView.html?idxno=519316",
+          "title_norm": "충남테크노파크서천해양바이오기업정주여건안내안전교육실시",
+          "sent_at": "2026-12-11T22:57:19.719050+00:00"
+        },
+        {
+          "link": "kukinews.com/article/view/kuk202612110176?mtm_campaign=naver",
+          "title_norm": "태안군2028년농어촌기본소득지급계획전군민연15만원씩",
+          "sent_at": "2026-12-11T22:57:19.719050+00:00"
+        },
+        {
+          "link": "gukjenews.com/news/articleView.html?idxno=3779652",
+          "title_norm": "충북도의회예결특위2027년예산안16억여원감액기금안원안의결",
+          "sent_at": "2026-12-11T22:57:19.719050+00:00"
+        },
+        {
+          "link": "newsmaker.or.kr/news/articleView.html?idxno=187465",
+          "title_norm": "강진군병영마을호텔인구감소대응우수사례로장관상",
+          "sent_at": "2026-12-11T22:57:19.719050+00:00"
+        },
+        {
+          "link": "newsclaim.co.kr/news/articleView.html?idxno=3086597",
+          "title_norm": "입법조사처인구감소세둔화에도청년순유출지속",
+          "sent_at": "2026-12-11T22:57:19.719050+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-11T07:57:15.148483+00:00"
+      "last_checked_utc": "2026-12-11T22:57:15.167362+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMic0FVX3lxTFBCVlBwUXhMZ05HWFNNaVFRSUJ3bkcwZExaZE1yUE9zc2NfWmM0OVZtNzNJNlBKejVrRjF1V2toSHdtUllDaVVaNUtWcl90c3psM2ZzUWFMbS1ONnVIcjlyU3YteEtWMjNoelhzSWctalowd0XSAXdBVV95cUxOb0Fxd3N0ejRVN2VwU2ZkamU3cVBDalBHa19HREEtQlhBWV9sZGZLTnBwMS1jVzc0U1pqRE1CMXRlYWIzVTdUYzNScmlDU3JCRDZRdldrQUtlcEtuMlpGVzFvbHR6UGlkT2tGMmZUWHVjSDNSQUhFMA?oc=5",
-          "title_norm": "인구감소지역울진군에울린올해100번째아기울음소리공공분만체계빛났다",
-          "sent_at": "2026-12-09T07:57:25.440323+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMiZEFVX3lxTE9tNHlqcHVZemowMEpMVUlUY0RiUlpSMjZQdUY1aUpCemJfSkNMOWE3QUlSd2x2NGZ3dGU0MXBkc214S2t5eXlqOHI5ZnEtLWp2MEMwM0d5RWpHS1dDT3V6elhvOUw?oc=5",
           "title_norm": "인구감소지역영양군의농어촌기본소득실험월20만원쓰러일부러나가요",
@@ -272,9 +297,14 @@
           "link": "idaegu.co.kr/news/articleView.html?idxno=567979",
           "title_norm": "인구감소지역울진서올해100번째아기탄생",
           "sent_at": "2026-12-10T22:57:37.846169+00:00"
+        },
+        {
+          "link": "natv.go.kr/natv/news/newsView.do?newsId=514789",
+          "title_norm": "입조처인구감소지역청년순유출지속조기포착해야",
+          "sent_at": "2026-12-11T22:57:23.282817+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-11T07:57:15.148483+00:00"
+      "last_checked_utc": "2026-12-11T22:57:15.167362+00:00"
     },
     "life": {
       "articles": [
@@ -317,13 +347,18 @@
           "link": "news.google.com/rss/articles/CBMicEFVX3lxTE1iTmU1QkptWFZFNF9nRl90aVQwVVJLZU5hZHVMTnBvNFI1VzhfT01idWhIV2xRWDgwMExsSGZBcFJqeHdTakVDbXpGcmd0ZUxTdEhYTjZBLTQ3M2VudnllWTJhSDk4OXU5SWRZdEJTLTA?oc=5",
           "title_norm": "대전중구생활인구분석설명회골목상권해법모색",
           "sent_at": "2026-12-10T22:57:41.459078+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibEFVX3lxTE9rTkpGNk1oOUFGdXhwS0Y1N0RTRzJVY1UxVTBlOTNrZGg5N2xHY0pFVE5MVWp1NHVJSlFUelBGNjJONTJXSFQybFhIOWhtSFQ1WVdfUDNYOGhQM3hXN0haYl93d0F3WUZlTnpySg?oc=5",
+          "title_norm": "군위군2026자치행정경영대상지역혁신부문대상월생활인구24만명돌파",
+          "sent_at": "2026-12-11T22:57:26.814325+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-11T07:57:15.148483+00:00"
+      "last_checked_utc": "2026-12-11T22:57:15.167362+00:00"
     }
   },
   "slot_runs": {
     "pm": "2026-12-11",
-    "am": "2026-12-11"
+    "am": "2026-12-12"
   }
 }
