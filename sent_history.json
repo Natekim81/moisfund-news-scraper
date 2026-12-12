@@ -4,31 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "gukjenews.com/news/articleView.html?idxno=3778398",
-          "title_norm": "영덕군인구감소대응우수사례경진대회장관상정책3건발표",
-          "sent_at": "2026-12-10T07:57:20.043968+00:00"
-        },
-        {
-          "link": "breaknews.com/1258674",
-          "title_norm": "영덕군인구감소대응우수사례로행안부장관상수상",
-          "sent_at": "2026-12-10T07:57:20.043968+00:00"
-        },
-        {
-          "link": "yna.co.kr/view/AKR20261210159800062?input=1195m",
-          "title_norm": "양양오색케이블카찬반맞서조속완공vs사업중단",
-          "sent_at": "2026-12-10T07:57:20.043968+00:00"
-        },
-        {
-          "link": "enewstoday.co.kr/news/articleView.html?idxno=2503057",
-          "title_norm": "하동협동조합매계인구감소대응우수사례대통령상수상",
-          "sent_at": "2026-12-10T07:57:20.043968+00:00"
-        },
-        {
-          "link": "shinailbo.co.kr/news/articleView.html?idxno=5093670",
-          "title_norm": "하동군인구감소대응전국1위대통령상수상",
-          "sent_at": "2026-12-10T07:57:20.043968+00:00"
-        },
-        {
           "link": "news.google.com/rss/articles/CBMia0FVX3lxTE9VdWt1aHlQeEpUQmFWR2JPRlpySk5yMnJCVGhiVk5ZeWRkQnB1dzU2VmptSmprUDJyV015TnpZeWpMUWVTcmdmY25yWkdHX0xrZGR3Z0o3b3cwWmNYNUstRmtYYzhGdnB6bXFn?oc=5",
           "title_norm": "내년지방소멸대응기금7500억원",
           "sent_at": "2026-12-10T22:57:34.339124+00:00"
@@ -237,17 +212,27 @@
           "link": "breaknews.com/1259256",
           "title_norm": "옥천군보건소스마트헬스케어찾아가는건강상담으로우수보건소입",
           "sent_at": "2026-12-12T07:57:18.732558+00:00"
+        },
+        {
+          "link": "biz.heraldcorp.com/article/10967617?ref=naver",
+          "title_norm": "누가지방가나봤더니35세이상몰렸지만청년86만명순유출",
+          "sent_at": "2026-12-12T22:57:21.338266+00:00"
+        },
+        {
+          "link": "news.kbs.co.kr/news/pc/view/view.do?ncd=8737204&ref=A",
+          "title_norm": "보은군지방소멸대응기금우수등급100억원확보",
+          "sent_at": "2026-12-12T22:57:21.338266+00:00"
+        },
+        {
+          "link": "newstnt.com/news/articleView.html?idxno=733754",
+          "title_norm": "충북도의회예산결산특별위원회제439회정례회제6차회의개최",
+          "sent_at": "2026-12-12T22:57:21.338266+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-12T07:57:12.857590+00:00"
+      "last_checked_utc": "2026-12-12T22:57:15.756293+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMiekFVX3lxTFByQXJzMjlQdW9HNzAxNjRUQmJTb3NKcXpua3dqVGdVSW1WTVRRQXBsNUZvcktqLV9XLXp3ZG1CU1pvNEJwenNtZDNWdlcyZE9LRWN0aGZoNzlieVk1MERycUFrRFROdEVVNmFEVkxTLVNjbDVabTVOZFZR?oc=5",
-          "title_norm": "김인영경기도의원농수산물기반지역산업육성추진청년농어업인인구감소지역우선지원",
-          "sent_at": "2026-12-10T07:57:23.718717+00:00"
-        },
         {
           "link": "idaegu.co.kr/news/articleView.html?idxno=567979",
           "title_norm": "인구감소지역울진서올해100번째아기탄생",
@@ -257,37 +242,17 @@
           "link": "natv.go.kr/natv/news/newsView.do?newsId=514789",
           "title_norm": "입조처인구감소지역청년순유출지속조기포착해야",
           "sent_at": "2026-12-11T22:57:23.282817+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiWkFVX3lxTE1fcWEzMGJ3ZXhrSU45eGgyU1N5eXc5ZGdoU2gyS3MtR0Q4WG5QS1ZsU1p2UFBBdm9lNy1kWkhZMTN1Sm9PT1dyc2JmSlh6d05ETjBjWkttbnp1dw?oc=5",
+          "title_norm": "대구시산하4개공사공단인구감소지역학생40명에장학금1천만원지원",
+          "sent_at": "2026-12-12T22:57:25.003068+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-12T07:57:12.857590+00:00"
+      "last_checked_utc": "2026-12-12T22:57:15.756293+00:00"
     },
     "life": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMiZkFVX3lxTE43T1ZRV05tNHdES2ZsSDNHTkF5WGtXQzktNHE1ZjlFeWJIYnBpS3V5MkE2RktycWI0WG9rTXZoemRybWtSd3pULUpFSGZiYzE2VnVuMlRHTXZ2dWY3Z2RlSFgtczZzUQ?oc=5",
-          "title_norm": "상주시삶의질향상중심의정책패러다임전환및생활인구확대대응",
-          "sent_at": "2026-12-10T07:57:27.396655+00:00"
-        },
-        {
-          "link": "ccdn.co.kr/news/articleView.html?idxno=1116897",
-          "title_norm": "대전중구생활인구데이터로골목상권활성화모색",
-          "sent_at": "2026-12-10T07:57:27.396655+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiVEFVX3lxTE1Td3dWYVA2ZnNiMDdfYXIwMG5nb1QyOWtOblZTM1Jmd1hfdkc1TE1kaElpYll3a29Lc3dmRElMLVc2emFRNkNrdXJfV2tRSUZmakktdA?oc=5",
-          "title_norm": "대전중구생활인구112만5000명외지인소비가전체카드사용액절반",
-          "sent_at": "2026-12-10T07:57:27.396655+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMibEFVX3lxTE1IZi01WHZKVUt2ZHRNNDRyQVBEZ21ieWRMWWFwMjU0ZlhFVzEyQlRwMU5lTzMzRUNsS1NUYUM0akhKWkZJVWQ1T0JNcXg3dW5IbHE5TmxFcUFoaXRaVUUyNzhIc2FWRmh6Nklmcg?oc=5",
-          "title_norm": "대전중구생활인구112만명분석골목상권활성화나선다",
-          "sent_at": "2026-12-10T07:57:27.396655+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiX0FVX3lxTE90MHVaNkpuNkNsSXIzM0RlNGVUZVhVa19HN01HaEtrU0lBTC1JN2lTb0IybElXbWh3UjhNdXViU2FtNE1jYUtWbldpdmVZczFCRVM0Wkw2a3J0NEsxX1hN?oc=5",
-          "title_norm": "대전시중구지역상인회대상생활인구분석설명회개최보도자료기사",
-          "sent_at": "2026-12-10T07:57:27.396655+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMia0FVX3lxTE43SkwtRjRERTd5SzZXU1JkR1k3UGtLeWhKOTFkRjZZTzJicU9zVUNpWmhsc3BNcnpNNkk4T241ZDhJeHBycUVSS1ltM3Zsektra2VLQklkNGw1U0FPa21YS1d5TUtkRGQ1XzZj?oc=5",
           "title_norm": "중구생활인구112만명분석",
@@ -319,11 +284,11 @@
           "sent_at": "2026-12-12T07:57:27.998931+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-12T07:57:12.857590+00:00"
+      "last_checked_utc": "2026-12-12T22:57:15.756293+00:00"
     }
   },
   "slot_runs": {
     "pm": "2026-12-12",
-    "am": "2026-12-12"
+    "am": "2026-12-13"
   }
 }
