@@ -4,46 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE9VdWt1aHlQeEpUQmFWR2JPRlpySk5yMnJCVGhiVk5ZeWRkQnB1dzU2VmptSmprUDJyV015TnpZeWpMUWVTcmdmY25yWkdHX0xrZGR3Z0o3b3cwWmNYNUstRmtYYzhGdnB6bXFn?oc=5",
-          "title_norm": "내년지방소멸대응기금7500억원",
-          "sent_at": "2026-12-10T22:57:34.339124+00:00"
-        },
-        {
-          "link": "webeconomy.co.kr/news/articleView.html?idxno=2410989",
-          "title_norm": "하동군인구감소대응우수사례전국1위주민주도자립경제성과",
-          "sent_at": "2026-12-10T22:57:34.339124+00:00"
-        },
-        {
-          "link": "gnmaeil.com/news/articleView.html?idxno=600745",
-          "title_norm": "하동군주민주도인구감소대응모델대통령상",
-          "sent_at": "2026-12-10T22:57:34.339124+00:00"
-        },
-        {
-          "link": "newstnt.com/news/articleView.html?idxno=733600",
-          "title_norm": "홍상금태안군의원태안군의2027년농어촌기본소득시범사업미신",
-          "sent_at": "2026-12-10T22:57:34.339124+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiaEFVX3lxTE5BMmkzMjZnOGRwbWJxaWxISjhyRVY3R1paV0h2Q3AzVFRWa0k2YXB1ZFNuUTdyX2ZLYnU2bUZQckVid1ZiTHZjbS1laHJua1BPNzZLR1FUM0pOWThUTmtxeFFrb2ZMY25m?oc=5",
-          "title_norm": "임성규의시민의삶지방소멸은정말지방만의문제일까",
-          "sent_at": "2026-12-10T22:57:34.339124+00:00"
-        },
-        {
-          "link": "gnnews.co.kr/news/articleView.html?idxno=651387",
-          "title_norm": "군민삶에서찾은지방소멸해법하동군전국최대기금확보",
-          "sent_at": "2026-12-10T22:57:34.339124+00:00"
-        },
-        {
-          "link": "eroun.net/news/articleView.html?idxno=98612",
-          "title_norm": "산불복원부터청년정착까지영덕군인구정책행안부장관상수상",
-          "sent_at": "2026-12-10T22:57:34.339124+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiYkFVX3lxTFBZZkgybjhGSW1adnBKYVdCTHVTV1BCeEtLcXRjQlVaYUgzVzNBZ0EwWUtwbXlWUmdkQmxocUtOOFNTODFRT0VBd25mSm5HVnd6UVhrdUpnNmp4YzJhZ1NPc2p3?oc=5",
-          "title_norm": "36억투입자월천문과학체험관옹진군지방소멸대응기금밑빠진독우려",
-          "sent_at": "2026-12-10T22:57:34.339124+00:00"
-        },
-        {
           "link": "sisaweek.com/news/articleView.html?idxno=239483",
           "title_norm": "인구감소지역특별법인구활력지역지원계속유지될까",
           "sent_at": "2026-12-11T07:57:20.599936+00:00"
@@ -227,17 +187,57 @@
           "link": "newstnt.com/news/articleView.html?idxno=733754",
           "title_norm": "충북도의회예산결산특별위원회제439회정례회제6차회의개최",
           "sent_at": "2026-12-12T22:57:21.338266+00:00"
+        },
+        {
+          "link": "goodmorningcc.com/news/articleView.html?idxno=457644",
+          "title_norm": "부여군재정여건회복위해강도높은세출조정재원확보",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
+        },
+        {
+          "link": "ccdn.co.kr/news/articleView.html?idxno=1117075",
+          "title_norm": "부여군관행적예산편성탈피민생지키고재정운영방식바꾼다",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
+        },
+        {
+          "link": "joongboo.com/news/articleView.html?idxno=363745189",
+          "title_norm": "대한외국인지원센터다문화한마음음악회개최",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
+        },
+        {
+          "link": "dynews.co.kr/news/articleView.html?idxno=878155",
+          "title_norm": "부여군관행예산에메스220억군비부담덜어낸다",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
+        },
+        {
+          "link": "kyongbuk.co.kr/news/articleView.html?idxno=4094009",
+          "title_norm": "영주시겨울윷놀이사냥꾼참가가족60팀선착순모집",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
+        },
+        {
+          "link": "newsgn.com/news/articleView.html?idxno=591632",
+          "title_norm": "경남권공공어린이재활병원공정률976내년개원순항",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
+        },
+        {
+          "link": "inews365.com/news/article.html?no=947656",
+          "title_norm": "옥천군보건소생활터298곳찾아건강관리통합건강증진사업4년연속",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
+        },
+        {
+          "link": "ggilbo.com/news/articleView.html?idxno=1198963",
+          "title_norm": "홍상금태안군의원농어촌기본소득시범사업미신청이유밝혀라",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
+        },
+        {
+          "link": "kukinews.com/article/view/kuk202612130007?mtm_campaign=naver",
+          "title_norm": "평창청옥산자작나무숲에63산림욕장조성완료고원관광산림휴",
+          "sent_at": "2026-12-13T07:57:23.413452+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-12T22:57:15.756293+00:00"
+      "last_checked_utc": "2026-12-13T07:57:16.911582+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "idaegu.co.kr/news/articleView.html?idxno=567979",
-          "title_norm": "인구감소지역울진서올해100번째아기탄생",
-          "sent_at": "2026-12-10T22:57:37.846169+00:00"
-        },
         {
           "link": "natv.go.kr/natv/news/newsView.do?newsId=514789",
           "title_norm": "입조처인구감소지역청년순유출지속조기포착해야",
@@ -247,27 +247,22 @@
           "link": "news.google.com/rss/articles/CBMiWkFVX3lxTE1fcWEzMGJ3ZXhrSU45eGgyU1N5eXc5ZGdoU2gyS3MtR0Q4WG5QS1ZsU1p2UFBBdm9lNy1kWkhZMTN1Sm9PT1dyc2JmSlh6d05ETjBjWkttbnp1dw?oc=5",
           "title_norm": "대구시산하4개공사공단인구감소지역학생40명에장학금1천만원지원",
           "sent_at": "2026-12-12T22:57:25.003068+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibkFVX3lxTE1mOHZOZ1Mtck1nTF9xU1llMVhBT2RRVnBkOUt4aXRJZFJQZDZmOGRTelhhU2o0d3ZjX19HZUFjSUtEVzQ0RF9hTDNHZG1fX2d2MTY3S0Ytd1plcE9oRHFiQU1jMmdSdFBZWDJRSUFB?oc=5",
+          "title_norm": "행안부청년인구감소지역마을기업심사시특례부여",
+          "sent_at": "2026-12-13T07:57:27.281012+00:00"
+        },
+        {
+          "link": "dailian.co.kr/news/view/1726685/?sc=Naver",
+          "title_norm": "청년인구감소지역마을기업자부담10로경감내년3월최종지정",
+          "sent_at": "2026-12-13T07:57:27.281012+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-12T22:57:15.756293+00:00"
+      "last_checked_utc": "2026-12-13T07:57:16.911582+00:00"
     },
     "life": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE43SkwtRjRERTd5SzZXU1JkR1k3UGtLeWhKOTFkRjZZTzJicU9zVUNpWmhsc3BNcnpNNkk4T241ZDhJeHBycUVSS1ltM3Zsektra2VLQklkNGw1U0FPa21YS1d5TUtkRGQ1XzZj?oc=5",
-          "title_norm": "중구생활인구112만명분석",
-          "sent_at": "2026-12-10T22:57:41.459078+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiakFVX3lxTE1mMHJvaEE1SVVfZEp6RlM0ajBxWTdpLTlBSDlWejJVOTlGSmhpMGJuUWNBaWQ5cEJHZ0xuaF8yN3d6S0RHOUc2ZTlQY3Yyd1p3ZHY3cEZ5ZUFXUkNSc29HSk16bjNmSHpKeGc?oc=5",
-          "title_norm": "골목상권살리기위해공공기관생활인구데이터공유한대전중구",
-          "sent_at": "2026-12-10T22:57:41.459078+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMicEFVX3lxTE1iTmU1QkptWFZFNF9nRl90aVQwVVJLZU5hZHVMTnBvNFI1VzhfT01idWhIV2xRWDgwMExsSGZBcFJqeHdTakVDbXpGcmd0ZUxTdEhYTjZBLTQ3M2VudnllWTJhSDk4OXU5SWRZdEJTLTA?oc=5",
-          "title_norm": "대전중구생활인구분석설명회골목상권해법모색",
-          "sent_at": "2026-12-10T22:57:41.459078+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMibEFVX3lxTE9rTkpGNk1oOUFGdXhwS0Y1N0RTRzJVY1UxVTBlOTNrZGg5N2xHY0pFVE5MVWp1NHVJSlFUelBGNjJONTJXSFQybFhIOWhtSFQ1WVdfUDNYOGhQM3hXN0haYl93d0F3WUZlTnpySg?oc=5",
           "title_norm": "군위군2026자치행정경영대상지역혁신부문대상월생활인구24만명돌파",
@@ -282,13 +277,18 @@
           "link": "kyongbuk.co.kr/news/articleView.html?idxno=4093966",
           "title_norm": "생활인구24만ib교육혁신군위군전국지역혁신대상",
           "sent_at": "2026-12-12T07:57:27.998931+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiZkFVX3lxTE5RUTJJV01tMkZNRlZjbTczY1dJdTZKVDJVMGVSNVJmc0hueTNjMnQzakhKb1RRZ09OVUdlcHhZQThucFFFcWl4UDJ3VXEyaHp6NUg3Vl9ZeW5GV0UwZ3I1WUpGUHNEZw?oc=5",
+          "title_norm": "서울생활인구와체류인구집계기준이다르다",
+          "sent_at": "2026-12-13T07:57:31.135927+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-12T22:57:15.756293+00:00"
+      "last_checked_utc": "2026-12-13T07:57:16.911582+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2026-12-12",
+    "pm": "2026-12-13",
     "am": "2026-12-13"
   }
 }
