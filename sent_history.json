@@ -4,41 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "breaknews.com/1259318",
-          "title_norm": "부여군세출구조조정재원다변화로재정전환",
-          "sent_at": "2026-12-11T22:57:19.719050+00:00"
-        },
-        {
-          "link": "ajunews.com/view/20261211175026612",
-          "title_norm": "부여군일반회계184억감소재정구조조정본격화",
-          "sent_at": "2026-12-11T22:57:19.719050+00:00"
-        },
-        {
-          "link": "newsworker.co.kr/news/articleView.html?idxno=519316",
-          "title_norm": "충남테크노파크서천해양바이오기업정주여건안내안전교육실시",
-          "sent_at": "2026-12-11T22:57:19.719050+00:00"
-        },
-        {
-          "link": "kukinews.com/article/view/kuk202612110176?mtm_campaign=naver",
-          "title_norm": "태안군2028년농어촌기본소득지급계획전군민연15만원씩",
-          "sent_at": "2026-12-11T22:57:19.719050+00:00"
-        },
-        {
-          "link": "gukjenews.com/news/articleView.html?idxno=3779652",
-          "title_norm": "충북도의회예결특위2027년예산안16억여원감액기금안원안의결",
-          "sent_at": "2026-12-11T22:57:19.719050+00:00"
-        },
-        {
-          "link": "newsmaker.or.kr/news/articleView.html?idxno=187465",
-          "title_norm": "강진군병영마을호텔인구감소대응우수사례로장관상",
-          "sent_at": "2026-12-11T22:57:19.719050+00:00"
-        },
-        {
-          "link": "newsclaim.co.kr/news/articleView.html?idxno=3086597",
-          "title_norm": "입법조사처인구감소세둔화에도청년순유출지속",
-          "sent_at": "2026-12-11T22:57:19.719050+00:00"
-        },
-        {
           "link": "thepublic.kr/news/articleView.html?idxno=331067",
           "title_norm": "대덕돌봄패키지에소멸대응기금1억정미선끊기면어떻게유지하나",
           "sent_at": "2026-12-12T07:57:18.732558+00:00"
@@ -147,17 +112,122 @@
           "link": "gukjenews.com/news/articleView.html?idxno=3780130",
           "title_norm": "충남tp서천해양바이오기업성장기반강화정주여건안전지원",
           "sent_at": "2026-12-13T22:57:18.843878+00:00"
+        },
+        {
+          "link": "weeklytoday.com/news/articleView.html?idxno=805447",
+          "title_norm": "위클리오늘장성군1214",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "shinailbo.co.kr/news/articleView.html?idxno=5094980",
+          "title_norm": "장성군내년북이북하면주민자치회출범",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "metroseoul.co.kr/article/20261214500721",
+          "title_norm": "장성군내년도주민자치회출범준비순항",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "joongangenews.com/news/articleView.html?idxno=570873",
+          "title_norm": "장성군내년주민자치회3곳서5곳으로확대",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE1QaTVacXFuWkJWM0ZwekF6MExsLWpWakhWcXdsNTlieFd1czgtOG9DOFI1dGJuNTk1d1F2T3A2amxqZkxiREhLY0E4RnN1cUNaUjVZZkxGTkFnZ2pKNGtlbElBOGhkaUtSWXJr?oc=5",
+          "title_norm": "성주군가족200명파자마파티로겨울나기지방소멸대응기금애지중지사업일환",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "mt.co.kr/policy/2026/12/14/2026121414513233735",
+          "title_norm": "야당반대뚫고한준호결국임명세종이전지방재정과제산적",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "amenews.kr/news/view.php?idx=69112",
+          "title_norm": "충남tp서천해양바이오기업안정적정착지원",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "ggilbo.com/news/articleView.html?idxno=1199357",
+          "title_norm": "충남도돌봄통합제공ai경로당만든다",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "sisanews24.co.kr/20135",
+          "title_norm": "충남도농촌경로당에ai입힌다논산부여에통합돌봄거점조성",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "jeonmae.co.kr/news/articleView.html?idxno=1322082",
+          "title_norm": "충남도경로당ai기반농촌통합돌봄거점조성",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "newspim.com/news/view/20261214000468",
+          "title_norm": "충남도논산부여에ai통합돌봄경로당조성",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "news.lghellovision.net/news/articleView.html?idxno=565853",
+          "title_norm": "충남도경로당에ai주치의도입통합돌봄거점",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "ccnnews.co.kr/news/articleView.html?idxno=419391",
+          "title_norm": "충남도경로당을ai돌봄거점으로논산부여부터",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "newsmaker.or.kr/news/articleView.html?idxno=187573",
+          "title_norm": "영암군지역경제선순환정책으로인구감소대응사례인정",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "eroun.net/news/articleView.html?idxno=98852",
+          "title_norm": "경북도고유가위기속수출368억달러기록일자리창출목표1068",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "idaegu.co.kr/news/articleView.html?idxno=568257",
+          "title_norm": "경북형민생경제정책성과로답하다고유가속10월누계수출368",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "ibuan.com/news/articleView.html?idxno=56922",
+          "title_norm": "부안광장20회원과군민들권익현군수는자진사퇴하라촉구",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294161&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+          "title_norm": "임미애tk신공항등요구안다시설계해야",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "news.bbsi.co.kr/news/articleView.html?idxno=4124542",
+          "title_norm": "임미애의원역대최대국비철도기회tk는계획으로말해야",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiZ0FVX3lxTE0zN2FkS0pPNkJaaFowRE5YUDN1RnYxTzVvMW1qNU1MUzA4a05kbnVOWVdXb1RVS1FHNW1VZ2gzN2NscmhTVTVSSVkxMlRpOGZLZGFZOG1BRzJiX2gtZWJYcjVTY1Fzc00?oc=5",
+          "title_norm": "지방소멸막을돈줄었다거창합천80억산청함양60억",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "newsworker.co.kr/news/articleView.html?idxno=519407",
+          "title_norm": "강진군병영마을호텔행안부장관상빈집재생으로외지인208증",
+          "sent_at": "2026-12-14T07:57:21.075376+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMib0FVX3lxTFBRWTlGckN4UE1lTy1kY2wxR1pjaXd2ajF4Y2VlSmlleThfZ3dteUI5N29STFVOYjVXbUdsREx5azZTYk5PVDlPa0FJT0xKQmZFT2FiOVdlVHpMeTFtVGxzb3Nqb0RRUXJDcldXZE95Y9IBckFVX3lxTE5BVmMzY09lQW5WbnlCWllSa0ZDUFlqNFp2b1JxWEFJSkI4bnJLZVY5YVNQRzdUYmFOQ1lOV0hxUE9keVV4YkFkMXZ1ZUdSRDRIMlVGd0JkR09zQ2x2RDk1VXZNd1YzTTlmYXFpYkxDdVpldw?oc=5",
+          "title_norm": "화순의만원주택과부여의0원성적표지방소멸기금의두얼굴",
+          "sent_at": "2026-12-14T07:57:22.682668+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-13T22:57:14.241885+00:00"
+      "last_checked_utc": "2026-12-14T07:57:15.025638+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "natv.go.kr/natv/news/newsView.do?newsId=514789",
-          "title_norm": "입조처인구감소지역청년순유출지속조기포착해야",
-          "sent_at": "2026-12-11T22:57:23.282817+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMiWkFVX3lxTE1fcWEzMGJ3ZXhrSU45eGgyU1N5eXc5ZGdoU2gyS3MtR0Q4WG5QS1ZsU1p2UFBBdm9lNy1kWkhZMTN1Sm9PT1dyc2JmSlh6d05ETjBjWkttbnp1dw?oc=5",
           "title_norm": "대구시산하4개공사공단인구감소지역학생40명에장학금1천만원지원",
@@ -172,17 +242,42 @@
           "link": "dailian.co.kr/news/view/1726685/?sc=Naver",
           "title_norm": "청년인구감소지역마을기업자부담10로경감내년3월최종지정",
           "sent_at": "2026-12-13T07:57:27.281012+00:00"
+        },
+        {
+          "link": "ngetnews.com/news/articleView.html?idxno=557037",
+          "title_norm": "인구감소지역지정후에도감소세계속청년유출여전",
+          "sent_at": "2026-12-14T07:57:26.301722+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTFBhb2VCaUlSM0toSnJnbldWWUwtcE5Ya21TaU5jdkZPLU1CSWxGLW5mOEVYcDFheG9OZlVrb1BiZkN4Q3dUVEZDU0E3UDFTUG9weUU4UWFqWXVaZXJYSXFXQW5iTnlER0JFM004?oc=5",
+          "title_norm": "공주시생활인구73만명돌파인구감소지역전국2위",
+          "sent_at": "2026-12-14T07:57:26.301722+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiaEFVX3lxTE9oajJPeXlObHZTalUybE1IZFd4LVgyd1BhVnJDUHpLV19SWUxRd3hscW94ekdWQ0N5U0swWGJGX0hHU2ptWjFBUll3RUJTTVlnSDdmZXF1UUI5SjRwSEk5bDV3eFVreGNO?oc=5",
+          "title_norm": "공주생활인구73만8740명전국인구감소지역89곳중두번째",
+          "sent_at": "2026-12-14T07:57:26.301722+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiWkFVX3lxTE9nUThNc19DRjc2enAwUWctU0g4WUtwaUNMdGRSNzhiTWZsOWRaZ2NteS14YUVCeW9OcDZSQnNtMzh0cTY0dDNxSDRqZXdyakRKTXZUc044X285dw?oc=5",
+          "title_norm": "행안부2027년마을기업공모청년및인구감소지역지원강화",
+          "sent_at": "2026-12-14T07:57:26.301722+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTFBMQmlpUk9UYnM5bWpNSllqREpveWl2dk5jUV83NVQ1X0tGZlNWWHlxdzIwb3ZrLVpselRHZ3ltMEFLYWJJMnhqeWNBRnZ4emRwSDREa1J4Z08xSlJGT2piOXE5cEFSNEhOd1FB?oc=5",
+          "title_norm": "인구감소지역예술인들의고민은전북문화관광재단현장속으로",
+          "sent_at": "2026-12-14T07:57:26.301722+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiVEFVX3lxTE51NHlsb3VELTc0Uzl4Y2lBRUphaFBzTGs0a1lSX0xzWUNKYkY3ZUtud25td2U4dkUxVUM1ZGRMM1lfa3VOZEswR3FGLWtIX1VtT1U0RQ?oc=5",
+          "title_norm": "국회입법조사처인구감소지역감소세둔화됐지만청년순유출지속위험조기포착해야",
+          "sent_at": "2026-12-14T07:57:26.301722+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-13T22:57:14.241885+00:00"
+      "last_checked_utc": "2026-12-14T07:57:15.025638+00:00"
     },
     "life": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMibEFVX3lxTE9rTkpGNk1oOUFGdXhwS0Y1N0RTRzJVY1UxVTBlOTNrZGg5N2xHY0pFVE5MVWp1NHVJSlFUelBGNjJONTJXSFQybFhIOWhtSFQ1WVdfUDNYOGhQM3hXN0haYl93d0F3WUZlTnpySg?oc=5",
-          "title_norm": "군위군2026자치행정경영대상지역혁신부문대상월생활인구24만명돌파",
-          "sent_at": "2026-12-11T22:57:26.814325+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMiWEFVX3lxTE41YUdOYkkyN1JXYWtSS2lEaE80VlptanE3VmRfTGxGYUxfMEU0ZmFldUdkWVhRQm5acWJBTjR4c2xqZVdiaWNtNFNLNGZnZ0dPcUViY084TFo?oc=5",
           "title_norm": "인구감소시대해법은생활인구확대",
@@ -197,13 +292,48 @@
           "link": "news.google.com/rss/articles/CBMiZkFVX3lxTE5RUTJJV01tMkZNRlZjbTczY1dJdTZKVDJVMGVSNVJmc0hueTNjMnQzakhKb1RRZ09OVUdlcHhZQThucFFFcWl4UDJ3VXEyaHp6NUg3Vl9ZeW5GV0UwZ3I1WUpGUHNEZw?oc=5",
           "title_norm": "서울생활인구와체류인구집계기준이다르다",
           "sent_at": "2026-12-13T07:57:31.135927+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibEFVX3lxTE9TcU5SS3U5YzFGbFRvRXBFLTNQMmVwbFBWMWVGZEcxc3BUMEQ2bHpkRGdBZU1VbHhXWUFkNzRGcnFWanY4WGNjNG8tbVlkRXExWEFJc3lxZ2g3N3lYeDd5R2ZLQnNZTW1URG4xWQ?oc=5",
+          "title_norm": "공주시농촌체험으로외국인과교류확대생활인구유입박차",
+          "sent_at": "2026-12-14T07:57:29.899177+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibEFVX3lxTFAxOHVNdGRKUTZwMUkwWWF0ajg5LURyY1ZTamlKSDVyb1FyY0NZZmt3d0pIYXRPZTZyUm1BVUl4WDFnWjRwclVZUGZPOExqM3RtV2pmSUxUTVZXMVRpWWZsZlprdXpXeGdVYm44Uw?oc=5",
+          "title_norm": "공주시생활인구74만명육박체류인구확대추진",
+          "sent_at": "2026-12-14T07:57:29.899177+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMickFVX3lxTFBQazdtZ2FpdVJ5YnhjT2s0OTRjRjkwbHRWTndBS1JiTE5UMTdkLXQ4VThpYzczTjJkRkstd1daRnhna1FaaDMza1V0QmZjUThiN00zMFRUblU4d1FZVWpmRDR6bkpBQUlOSXRTQ2J4MF9nQQ?oc=5",
+          "title_norm": "공주생활인구74만육박충남1위",
+          "sent_at": "2026-12-14T07:57:29.899177+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTE5TNmlhNWtpM1Vhc3pIaEw3ZFpGc1VkMVlTalhyRGZVY0s2UXRvREZpT3pqRWxVcXhXUzF2dHZvbUE3Rk5jdG41a3pINlBQdjRMOGxMOURsby1fdVZ3TmkyV3RZdm82UEhqMEVR?oc=5",
+          "title_norm": "지방소멸위기지역사회가함께극복한다공주시생활인구확대나서",
+          "sent_at": "2026-12-14T07:57:29.899177+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibkFVX3lxTE9PV2xvT19NZ3pMbXdxNEtGM3BIRXBwTmpUNUE1QUtocm81VFRYb3F6cnZzR3ZTSHRoVVFtN08tTnREdzg2eFRGYjBMTEZMc0R1b3VtSXF3SGFHTzJnM1RjbWsxdWZiSURob1lyaDFB?oc=5",
+          "title_norm": "충남공주시민관합동인구정책홍보캠페인생활인구확대나서",
+          "sent_at": "2026-12-14T07:57:29.899177+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMib0FVX3lxTE9vb0ZfUEtpLThJVms1Z3lTLWNWdVlhUGQzejI3bS1xNnZNMWJuMnVpNzVYaXBCYjhzemY3WjVEMnF1UUF5ZjJTb2NxV2NYYldXWXVEenBjOW1uUDN5RF9wVFo5TEVvZUFJYWszWF9YMNIBc0FVX3lxTE1LYS0yMDBCbGlyOGJhNUk0Y2RvUC0yREdhamhTYmgtVTVMUWxaeDdTUFZvN2l6MTFxcGxsVHB6NEo5WmpsS3pSN1hZa09jWVFONUJmMUdRcE5fNWJxcTQ1S2NJcy1hUl9EVW1wU29jSDU3d1U?oc=5",
+          "title_norm": "인터뷰오태완의령군수의령생활인구250만시대열어지방소멸극복하겠다",
+          "sent_at": "2026-12-14T07:57:29.899177+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiY0FVX3lxTFBOZjEwUV8wSzFuWHIxMlpGSHV6WDktdGNVODVBNEt1b05OTW9MQ2Q4dlpwZFBzVi1tWlZWNXJsWjBNc1FhQUg3Zk11MXRzeVpCV0JrVmE0WnpRVExWaHpSSjl4Yw?oc=5",
+          "title_norm": "공주시생활인구73만명시대온누리공주시민41만명돌파",
+          "sent_at": "2026-12-14T07:57:29.899177+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-13T22:57:14.241885+00:00"
+      "last_checked_utc": "2026-12-14T07:57:15.025638+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2026-12-13",
+    "pm": "2026-12-14",
     "am": "2026-12-14"
   }
 }
