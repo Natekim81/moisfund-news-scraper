@@ -4,41 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "donga.com/news/Society/article/all/20261214/135199348/2",
-          "title_norm": "논산부여경로당에ai주치의도입",
-          "sent_at": "2026-12-14T22:57:30.460576+00:00"
-        },
-        {
-          "link": "kukinews.com/article/view/kuk202612140197?mtm_campaign=naver",
-          "title_norm": "통하는충남충남도서산시롯데관광개발크루즈산업활성화협",
-          "sent_at": "2026-12-14T22:57:30.460576+00:00"
-        },
-        {
-          "link": "breaknews.com/1259834",
-          "title_norm": "임미애대구경북언제까지홀대타령만할건가이제는계획으로말",
-          "sent_at": "2026-12-14T22:57:30.460576+00:00"
-        },
-        {
-          "link": "tk.newdaily.co.kr/site/data/html/2026/12/14/2026121450376.html",
-          "title_norm": "경북도고유가위기속민생경제선방수출일자리동반성장",
-          "sent_at": "2026-12-14T22:57:30.460576+00:00"
-        },
-        {
-          "link": "gndomin.com/news/articleView.html?idxno=500949",
-          "title_norm": "경남도제1기인구정책도민참여단해단식개최",
-          "sent_at": "2026-12-14T22:57:30.460576+00:00"
-        },
-        {
-          "link": "seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/14/20261214500264?wlog_tag3=naver",
-          "title_norm": "경북도의회예결특위도청도교육청정리추경예산안심사진행",
-          "sent_at": "2026-12-14T22:57:30.460576+00:00"
-        },
-        {
-          "link": "kyongbuk.co.kr/news/articleView.html?idxno=4094273",
-          "title_norm": "경북도의회예결특위정리추경심사농어촌기본소득재원분담쟁점",
-          "sent_at": "2026-12-14T22:57:30.460576+00:00"
-        },
-        {
           "link": "news.google.com/rss/articles/CBMibEFVX3lxTE5INXpYd1VSMkdlN3c4bWdPX2ZIMXhGUHJxQlBTVm5ndzNGRnUyTi1kNjZkZ1VIR2VuUHdQLS1jRDVkamh5dHlNV0lHQkVBMlFob3kwMlRHRElLMzJraWxwSmZaLU9iakdJNmtnRw?oc=5",
           "title_norm": "곡성군외국인주민문화체험지원",
           "sent_at": "2026-12-15T07:57:19.938926+00:00"
@@ -342,17 +307,92 @@
           "link": "jjn.co.kr/news/articleView.html?idxno=1060291",
           "title_norm": "호남권유일365일24시아이돌봄센터문활짝",
           "sent_at": "2026-12-16T22:57:25.674819+00:00"
+        },
+        {
+          "link": "gukjenews.com/news/articleView.html?idxno=3785382",
+          "title_norm": "수도권집중깨고지방분권으로배진석경북도의원정책토론회",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "ekn.kr/web/view.php?key=20261217025384824",
+          "title_norm": "패트롤경북도의회경북여성정책개발원경북연구원경북농협",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "inews24.com/view/2038576",
+          "title_norm": "배진석경북도의원인구늘리기만으론한계지역소멸대응패러다",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "gukjenews.com/news/articleView.html?idxno=3785410",
+          "title_norm": "영덕군창업지원성과공유회기업3곳사업추진사례발표",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "dkilbo.com/news/articleView.html?idxno=564927",
+          "title_norm": "영덕군지역창업20개팀한자리에지역자원사업화성과공유",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "gukjenews.com/news/articleView.html?idxno=3785394",
+          "title_norm": "안동시111월출생등록아629명전년동기보다167증가",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "cnbnews.com/news/articleView.html?idxno=1028976",
+          "title_norm": "성주군경북도외국인정책평가2년연속수상",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "pennmike.com/news/articleView.html?idxno=134630",
+          "title_norm": "성주군선순환군정기쁨배가되다",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "amnews.co.kr/news/articleView.html?idxno=76252",
+          "title_norm": "충남형농촌통합돌봄모델가동한다",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "kyongbuk.co.kr/news/articleView.html?idxno=4094678",
+          "title_norm": "사설경북22개시군중19곳이소멸영역충격",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "gukjenews.com/news/articleView.html?idxno=3785319",
+          "title_norm": "목요언론인클럽45년언론정신잇다충청투데이지방소멸대응기금",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "weeklytoday.com/news/articleView.html?idxno=805983",
+          "title_norm": "위클리오늘제306회연천군의회제2차정례회제8차본회의5분자유발",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiWkFVX3lxTE1pQ3VidEl3WUNEYXdvTFFCRVRYV0lidmd6TFl0MWlBcy1TSlNWMmUyZkJFSkFCWkZERk8yQWZIVktiVDlZT09FcENSeEdIN3M1LTVHR2pIMlkzdw?oc=5",
+          "title_norm": "진안군지방소멸대응기금전략특강지방소멸과로컬창업",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "kihoilbo.co.kr/news/articleView.html?idxno=3044460",
+          "title_norm": "자치시대인구감소위기를기회로동두천의새로운출발",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibkFVX3lxTE1OdGhTa1h2ZU42LW5GY2FFamw5dTBrMS1qTll3YUFheloxZ0FfQ1lLUkFhQmJDTm5UTUFnNTFLZFItOEpMdHFabkltUzNpaTVxVlpGb29iNE5DaUJtcHM0M25aTWVObzRZTVpKQVBn?oc=5",
+          "title_norm": "연천군의회고원호의원인구5만명달성위한연천형인구전략촉구",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMib0FVX3lxTE1jeDZRdTFQeXM3aXpKOXE3c09vc1lVM3ZSbzVsSEFpcXNkYVEyZ3dRNmY2V1pPS0pwTnRoQmVGa1lFeE9ZZ3ZfSGx1RDNBVGpQbHhta0lUZ1U1eVBfS1hRRm5Ic1FVOE1jUjhTby1Vdw?oc=5",
+          "title_norm": "고원호의원연천인구전략골든타임이제속도가관건",
+          "sent_at": "2026-12-17T07:57:22.625860+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-16T22:57:18.796279+00:00"
+      "last_checked_utc": "2026-12-17T07:57:17.147874+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "nongmin.com/article/20261214500732",
-          "title_norm": "내년마을기업120여곳공모청년일자리창출인구감소지역특례",
-          "sent_at": "2026-12-14T22:57:34.148411+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMiXEFVX3lxTFBPOVVoZVd0WnpBQTFHUkhFRkdRZDVvRk42clVKc3JsbXpJXzdZSDM0bWFvM2NySXhRbDVvcU9QdEt1UjNwaTBEcHBqNnhBeGhkLVhPa0JENHIzejU0?oc=5",
           "title_norm": "충남도의회인구감소지역이주자취득세감면확대촉구",
@@ -389,20 +429,10 @@
           "sent_at": "2026-12-16T07:57:25.563500+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-16T22:57:18.796279+00:00"
+      "last_checked_utc": "2026-12-17T07:57:17.147874+00:00"
     },
     "life": {
       "articles": [
-        {
-          "link": "tournews21.com/news/articleView.html?idxno=150422",
-          "title_norm": "공주시인구소멸정면돌파생활인구73만시대연다",
-          "sent_at": "2026-12-14T22:57:37.721629+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiakFVX3lxTE5Qb1U1Um85dmJZck4xakJ4RXdCYzA0TlV3RDRVNnhUbU16UG1iQUZ5QnJ3eU9laGNRX29DOTlsNFQ1MTNSV3NsNzJTU3AzcjZhd3dPOFNrMTVZYk1nNW55Sm9HMm5XaGVvYVE?oc=5",
-          "title_norm": "공주시온누리공주시민41만명돌파생활인구확대나서",
-          "sent_at": "2026-12-14T22:57:37.721629+00:00"
-        },
         {
           "link": "news.google.com/rss/articles/CBMiakFVX3lxTE03ZW5Ua0Y3ZzhuT0hZZjhldVI4d1JVOVZMdi1sWVkxSkJXY0N3TmxDblFnV1BfZTdKNHI4cGVtcVBFekxQQkU0QnVhTjNCR0ZQR3NIR3VLQTVld2JYazlNTGxPWkJjaUlEeEE?oc=5",
           "title_norm": "보령시로컬호스트53곳연결민간주도생활인구유치추진",
@@ -452,13 +482,23 @@
           "link": "breaknews.com/1260856",
           "title_norm": "제천시의회정책연구회생활인구체류확대지역소비활성화해법제",
           "sent_at": "2026-12-16T22:57:32.837753+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiWEFVX3lxTE9EczlOTzJMcmNwNnF1dFNIZzM4ZXBhR3FJNWx0Z1FjYXVfeTluTE9nTG9jekRNNlIxNC14bk5hNEpFU3hhVXlPTWhxSXZ0RmdrbFYydUNfS2o?oc=5",
+          "title_norm": "가족체류형워케이션생활인구증가효자손",
+          "sent_at": "2026-12-17T07:57:30.073064+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibkFVX3lxTFBjV0t6UGdESkhjWHpWQUpNMk5LMXJPeEJTYk83UGY1dWlOZm1XQVFsOVJjX2MtYzJlMTQ1TDdwVndUMlFIbE91MG4ydjRNUE5ZMzY0b2hMTzBYeGduSThLSENtMzIxS2dLaVV4a25B?oc=5",
+          "title_norm": "특별기고생활인구의역설정부의재정지원체계개편이시급하다",
+          "sent_at": "2026-12-17T07:57:30.073064+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-16T22:57:18.796279+00:00"
+      "last_checked_utc": "2026-12-17T07:57:17.147874+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2026-12-16",
+    "pm": "2026-12-17",
     "am": "2026-12-17"
   }
 }
