@@ -4,61 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "kado.net/news/articleView.html?idxno=2092934",
-          "title_norm": "대포농공단지기숙사준공구인난숨통기대",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "ekn.kr/web/view.php?key=20261221024496144",
-          "title_norm": "패트롤해남군완도군진도군",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "sentv.co.kr/article/view/sentv202612210216",
-          "title_norm": "명현관해남군수민생경제살리기총력공직사회부터소비실천",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "joongdo.co.kr/web/view.php?key=20261222010007342",
-          "title_norm": "명현관해남군수농어촌기본소득지역경제마중물되도록준비철저",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "newscj.com/news/articleView.html?idxno=3459389",
-          "title_norm": "남원산내면시유지12만30여년간활용방안못찾아",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "idaegu.co.kr/news/articleView.html?idxno=569052",
-          "title_norm": "성주군참그린사회통합프로그램성료한국어실력에지역이해도까지",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "ttlnews.com/news/articleView.html?idxno=3174340",
-          "title_norm": "지방소멸대응기금20억원축소사전동의누락진안군의회정례회서",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "news.google.com/rss/articles/CBMiS0FVX3lxTE8yX0o0N1NtT3hYaERNc0ZqbWt4dFdjN0xzV3Joai1VU0NIbnFyS2tvYjhEeGh1dlZ3dXpNdHBPLXZFUzYxNUdOWm1aRQ?oc=5",
-          "title_norm": "곡성어린이도서관성인독서동아리문집발간으로한해활동마무리뉴스",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "kjdaily.com/article.php?aid=1797846862696070002",
-          "title_norm": "행정통합에도생활서비스격차광역생활권해법될까",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "gndomin.com/news/articleView.html?idxno=501977",
-          "title_norm": "도민칼럼나를사유하게하는모습들",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
-          "link": "domin.co.kr/news/articleView.html?idxno=1579562",
-          "title_norm": "최훈식장수군수정치행보중앙서도통했다",
-          "sent_at": "2026-12-21T22:57:27.518846+00:00"
-        },
-        {
           "link": "m.skyedaily.com/news_view.html?ID=316585",
           "title_norm": "권신일국힘경기도당부위원장인문도시가ai시대에생존할유일한",
           "sent_at": "2026-12-22T07:57:22.194891+00:00"
@@ -572,17 +517,127 @@
           "link": "gukjenews.com/news/articleView.html?idxno=3791341",
           "title_norm": "평창군20272031년인구정책기본계획최종보고회개최3대목표제시",
           "sent_at": "2026-12-23T22:57:26.623621+00:00"
+        },
+        {
+          "link": "hankookilbo.com/news/article/A2026122416140000003?did=NA",
+          "title_norm": "군위군의올10대뉴스는신공항군부대이전광역철도",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "yna.co.kr/view/AKR20261224127100054?input=1195m",
+          "title_norm": "곡성소식국제정원박람회유치협약체결",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "seoul.co.kr/news/publicnews/2026/12/24/20261224500200?wlog_tag3=naver",
+          "title_norm": "곡성군전남광주인구정책우수시군평가대상수상",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "ekn.kr/web/view.php?key=20261224025307765",
+          "title_norm": "패트롤목포시영광군함평군곡성군",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "newsworker.co.kr/news/articleView.html?idxno=521743",
+          "title_norm": "곡성군인구정책평가대상돌아오지촌워케이션호평",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "sentv.co.kr/article/view/sentv202612240109",
+          "title_norm": "곡성군인구정책대상53명정착980명체류성과",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "joongangenews.com/news/articleView.html?idxno=573371",
+          "title_norm": "곡성군정착기반확충생활인구확대인구정책대상",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "srtimes.kr/news/articleView.html?idxno=221274",
+          "title_norm": "곡성군인구정책평가대상받아",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "greened.kr/news/articleView.html?idxno=358542",
+          "title_norm": "주거일자리문화치유결합한곡성형정착모델인구정책대상수",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "pressian.com/pages/articles/2026122415572116163?utm_source=naver&utm_medium=search",
+          "title_norm": "군위군미래100년밑그림그렸다2026년을달군10대뉴스",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "m-i.kr/news/articleView.html?idxno=2035261",
+          "title_norm": "대구군위군2026년10대뉴스광역철도부터농업예산까지",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "seoul.co.kr/news/society/2026/12/24/20261224500221?wlog_tag3=naver",
+          "title_norm": "군위군이선정한2026년올해10대뉴스",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiYEFVX3lxTE9VS3FLX0NaVlI2U1ExYjIxelMxTzlLWGZOWlZmZGN6SjNIeU5PdW9hd2hnbkNEc0FGenA3aEJmRXdkVTVZYUFfTmQxdXI2bXlLUUw3Y3k1NHEtUjUxcmNHNNIBeEFVX3lxTFBHUkJ0SGFzbzRTMzY1RkZ4SER5blF1MWdfVEg1ajRScTZ6cEpHbE0yU01GRUNjcmNwd0NJWTZQMDBncWVNaUFtYzFqRlVYcTRkdGx3X2ZsbGk1R0JjSGVlc0JXRFE0OHNtNVlDbXRqUnlSdk9xNE9xRg?oc=5",
+          "title_norm": "군위군tk신공항등올해10대뉴스키워드발표",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "joongangenews.com/news/articleView.html?idxno=573369",
+          "title_norm": "완도군섬정주여건개선외국인정착지원인구정책우수상",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "shinailbo.co.kr/news/articleView.html?idxno=5099099",
+          "title_norm": "완도군인구정책평가우수상섬정주여건개선성과",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "newsworker.co.kr/news/articleView.html?idxno=521666",
+          "title_norm": "완도군인구정책평가우수상섬거점외국인모델호평",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "shinailbo.co.kr/news/articleView.html?idxno=5099071",
+          "title_norm": "밀양시하반기적극행정우수공무원7명선정",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "kpinews.kr/newsView/1065579209316387",
+          "title_norm": "밀양시하반기적극행정우수공무원발표최우수는박종근혁신정책",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "sedaily.com/article/20130698?ref=naver",
+          "title_norm": "국민의힘경기도당공공기관이전전면재검토해야",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "newsis.com/view/NISX20261224_0003922722",
+          "title_norm": "곡성소식군벼경영안정대책비올165억지원등",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297025&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+          "title_norm": "완도군기본소득시범사업재원과소비인프라챙겨야",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "kukinews.com/article/view/kuk202612240021?mtm_campaign=naver",
+          "title_norm": "평창군생활인구43만명매년3확대추진인구감소대응42개세부",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
+        },
+        {
+          "link": "seoul.co.kr/news/society/2026/12/23/20261223500203?wlog_tag3=naver",
+          "title_norm": "상주시주민주도형마을리빙랩3년결산2027년상주형리빙랩정착원",
+          "sent_at": "2026-12-24T07:57:23.864323+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-23T22:57:19.661104+00:00"
+      "last_checked_utc": "2026-12-24T07:57:17.923671+00:00"
     },
     "pop": {
       "articles": [
-        {
-          "link": "hangyo.com/news/article.html?no=110508",
-          "title_norm": "인구감소지역교원수급난교육기회격차",
-          "sent_at": "2026-12-21T22:57:31.064835+00:00"
-        },
         {
           "link": "ikld.kr/news/articleView.html?idxno=346316",
           "title_norm": "엄태영의원인구감소지역필수의료지원강화추진",
@@ -654,15 +709,10 @@
           "sent_at": "2026-12-23T07:57:29.291898+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-23T22:57:19.661104+00:00"
+      "last_checked_utc": "2026-12-24T07:57:17.923671+00:00"
     },
     "life": {
       "articles": [
-        {
-          "link": "news.google.com/rss/articles/CBMibkFVX3lxTFBoN1JrM1lBUUZsYV9Ic1U0ZXRaSFhGSW5wd1F6S3hHM1BwM2ctUFBVXzQ0WjlxN0NLV3ZOeUpNYVlIc1RxZ0ZrUkh1RkdtVU94RHZUU29TekJld3hUSm1KRjJSNE94a3ljclo0T0dB0gFzQVVfeXFMTkg1MFBCMUFSZ2lZbnkzYW1ReEczVzJKNTN3b0pLTlllZm1OWFVfUUxsd0FTbGJTV3F4WnljTEdYdzVqUW04OS0yZ2JTTl9OYlNLY1ZlLU15T0tYYUNKVmlsNEg4VXdHSnVPa29MV3h1b0FxYw?oc=5",
-          "title_norm": "인파몰린앞산크리스마스축제조재구대구남구청장생활인구50만시대연다",
-          "sent_at": "2026-12-21T22:57:34.632675+00:00"
-        },
         {
           "link": "news.lghellovision.net/news/articleView.html?idxno=567025",
           "title_norm": "속초시생활인구도내2위교부세최하위개선건의",
@@ -752,13 +802,23 @@
           "link": "news.google.com/rss/articles/CBMibkFVX3lxTE5LWUZwYUgyV0hUcHQ1NkQ5SWcwQ0pPSFRuM2dmaHBNdHJMV1VITE5LblU2a01ReWJIN05FRjU5VWRUME9jUXlCcXhtQTdsYnFQd2dwNUNva29GODlSY2VxaWNGdmtkazZDYUk4TGFn?oc=5",
           "title_norm": "평창군인구감소대응5개년기본계획최종보고회청년정착생활인구확대",
           "sent_at": "2026-12-23T22:57:33.713065+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMia0FVX3lxTFBLem5OelZKNzFkR0xtWnJqWjlKcWVvQmRJd1JIWTBuYWZ0MVd5Tm9ER0JTNmFVZW1WSzM4Z25xTTg4eUhDNHNpU0FHQlVqYmdPS1ljc0poMHZqVW9CTkczSHh2bHpMN1hqbnow?oc=5",
+          "title_norm": "곡성군전남광주인구정책대상정착생활인구성과인정",
+          "sent_at": "2026-12-24T07:57:31.172377+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMibkFVX3lxTE1qelVLc2pGTWZNd3NXUEpGeDE5UnFNc0E2eGRYUEFSV3JQRXFhQ3lFZEJiZUw2LUZBbGhKZGRBV05JS20xN0F1c0R5MFpxVTZRQ3FsamtmRFVyX2hPd3BWY29WclJxNXhjZTlRUlhB?oc=5",
+          "title_norm": "평창군인구감소해법바꾼다청년정착생활인구확대에5년집중",
+          "sent_at": "2026-12-24T07:57:31.172377+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-23T22:57:19.661104+00:00"
+      "last_checked_utc": "2026-12-24T07:57:17.923671+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2026-12-23",
+    "pm": "2026-12-24",
     "am": "2026-12-24"
   }
 }
