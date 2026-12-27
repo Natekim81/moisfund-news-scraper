@@ -4,21 +4,6 @@
     "fund": {
       "articles": [
         {
-          "link": "gukjenews.com/news/articleView.html?idxno=3792898",
-          "title_norm": "권오상서구청장세번째초등돌봄시설비산점개소정원20명",
-          "sent_at": "2026-12-25T07:57:23.599029+00:00"
-        },
-        {
-          "link": "ekn.kr/web/view.php?key=20261225024448156",
-          "title_norm": "패트롤포항시의성군최선희김명정영주시의원예천군군위군",
-          "sent_at": "2026-12-25T07:57:23.599029+00:00"
-        },
-        {
-          "link": "thepublic.kr/news/articleView.html?idxno=333066",
-          "title_norm": "국민의힘경기도당경기북부는희생할때만수도권인가공공기관이",
-          "sent_at": "2026-12-25T07:57:23.599029+00:00"
-        },
-        {
           "link": "newsclaim.co.kr/news/articleView.html?idxno=3088506",
           "title_norm": "소멸위기넘어기회의땅으로2026군위10대뉴스",
           "sent_at": "2026-12-26T07:57:23.376336+00:00"
@@ -167,27 +152,48 @@
           "link": "news1.kr/local/sejong-chungbuk/6399307",
           "title_norm": "빗나간휴양객유치보은군솔빛워케이션센터이용객0",
           "sent_at": "2026-12-27T07:57:27.406322+00:00"
+        },
+        {
+          "link": "jnilbo.com/news/articleView.html?idxno=90000097448",
+          "title_norm": "곡성군인구정책평가대상정착생활인구성과",
+          "sent_at": "2026-12-27T22:57:40.424582+00:00"
+        },
+        {
+          "link": "idomin.com/news/articleView.html?idxno=2023203",
+          "title_norm": "기고농어촌기본소득확대경남은홀대누구의책임인가",
+          "sent_at": "2026-12-27T22:57:40.424582+00:00"
+        },
+        {
+          "link": "dkilbo.com/news/articleView.html?idxno=565937",
+          "title_norm": "대구시남구앞산건강치유공원조성시동",
+          "sent_at": "2026-12-27T22:57:40.424582+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-27T07:57:20.513575+00:00"
+      "last_checked_utc": "2026-12-27T22:57:36.144187+00:00"
     },
     "pop": {
       "articles": [
         {
-          "link": "news.google.com/rss/articles/CBMickFVX3lxTFBuOHhPSWVsLVRNZ2pRLW9rdkNoczFhbF9YbnQweFY2b0VtYVBsaDk3Y1dqWFhZQjRZNGptUW1vV1ZUYnJNbDNyajR2Nkx0emx2QkdfVDROYTFDUUV6R05tZlFhTDdLbWZ5ZWszaWFHbjIwZw?oc=5",
-          "title_norm": "동네의원의만성질환관리강화인구감소지역검체검사지원확대",
-          "sent_at": "2026-12-25T22:57:27.086725+00:00"
+          "link": "news.google.com/rss/articles/CBMiYkFVX3lxTE9acENpSlk0WkExT0lfa2xSZEY2Q3A1RG1Rc3BJTFlleDNBZmVrZnM5b3Z2b212TEdYY3I1NWRYRVFtWXlHM1pYd1JSTF9PSTl5R1huMVlRZHR4cl81NkZPVlN3?oc=5",
+          "title_norm": "김선교인구감소지역지원정책성과국회보고의무화",
+          "sent_at": "2026-12-27T22:57:44.026924+00:00"
         }
       ],
-      "last_checked_utc": "2026-12-27T07:57:20.513575+00:00"
+      "last_checked_utc": "2026-12-27T22:57:36.144187+00:00"
     },
     "life": {
-      "articles": [],
-      "last_checked_utc": "2026-12-27T07:57:20.513575+00:00"
+      "articles": [
+        {
+          "link": "g1tv.co.kr/news?mid=1_207_6&newsid=352919",
+          "title_norm": "평창군생활인구매년3확대추진",
+          "sent_at": "2026-12-27T22:57:47.542319+00:00"
+        }
+      ],
+      "last_checked_utc": "2026-12-27T22:57:36.144187+00:00"
     }
   },
   "slot_runs": {
     "pm": "2026-12-27",
-    "am": "2026-12-27"
+    "am": "2026-12-28"
   }
 }
