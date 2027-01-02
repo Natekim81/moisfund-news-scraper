@@ -339,7 +339,7 @@
           "sent_at": "2027-01-02T03:32:43.344513+00:00"
         }
       ],
-      "last_checked_utc": "2027-01-02T03:32:37.291620+00:00"
+      "last_checked_utc": "2027-01-02T07:57:14.196438+00:00"
     },
     "pop": {
       "articles": [
@@ -357,9 +357,14 @@
           "link": "mpmbc.co.kr/NewsArticle/1552971",
           "title_norm": "전남광주인구감소지역생활인구큰폭증가",
           "sent_at": "2027-01-01T22:57:22.109927+00:00"
+        },
+        {
+          "link": "news.google.com/rss/articles/CBMiV0FVX3lxTE5za01GN1RCaHZMS1drVjhtbHlGTW16Q0x5dDNjelJ3R1A3QjluTWY1X2s2YU9hcFBVS0pRVlJ3SXhaQmRRWFVWT1liMUkySVJYQUp0NXhBbw?oc=5",
+          "title_norm": "2027의료제도의원초진2만1210원재진1만4030원으로인상인구감소지역진찰료5",
+          "sent_at": "2027-01-02T07:57:23.341430+00:00"
         }
       ],
-      "last_checked_utc": "2027-01-02T03:32:37.291620+00:00"
+      "last_checked_utc": "2027-01-02T07:57:14.196438+00:00"
     },
     "life": {
       "articles": [
@@ -404,11 +409,11 @@
           "sent_at": "2026-12-31T22:57:33.070329+00:00"
         }
       ],
-      "last_checked_utc": "2027-01-02T03:32:37.291620+00:00"
+      "last_checked_utc": "2027-01-02T07:57:14.196438+00:00"
     }
   },
   "slot_runs": {
-    "pm": "2027-01-01",
+    "pm": "2027-01-02",
     "am": "2027-01-02"
   }
 }
